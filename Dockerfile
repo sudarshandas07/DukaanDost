@@ -1,1 +1,6 @@
-Remove default Nginx welcome page and default server blockRUN rm -rf /usr/share/nginx/html/* /etc/nginx/conf.d/default.confCopy the Dukaan Dost application into the web rootCOPY index.html /usr/share/nginx/html/index.htmlConfigure Nginx to serve Dukaan Dost directly on port 3000RUN printf '%s\n' 'server {' '    listen 3000;' '    server_name localhost;' '    root /usr/share/nginx/html;' '    index index.html;' '    location / {' '        try_files $uri$uri/ /index.html;' '    }' '}' > /etc/nginx/conf.d/dukaandost.confExpose port 3000 to match docker-compose.ymlEXPOSE 3000Run Nginx in the foregroundCMD ["nginx", "-g", "daemon off;"]
+FROM nginx:alpine
+RUN rm -rf /usr/share/nginx/html/* /etc/nginx/conf.d/default.conf
+COPY index.html /usr/share/nginx/html/index.html
+RUN printf 'server {\n    listen 3000;\n    server_name localhost;\n    root /usr/share/nginx/html;\n    index index.html;\n    location / {\n        try_files $uri $uri/ /index.html;\n    }\n}\n' > /etc/nginx/conf.d/dukaandost.conf
+EXPOSE 3000
+CMD ["nginx", "-g", "daemon off;"]
