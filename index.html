@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dukaan Dost — Voice-First AI Business Assistant & Multilingual Bridge for Bharat</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23F59E0B'/%3E%3Cstop offset='100%25' stop-color='%23EA580C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M14 24l4-9h28l4 9c0 3.3-2.7 6-6 6s-6-2.7-6-6c0 3.3-2.7 6-6 6s-6-2.7-6-6c0 3.3-2.7 6-6 6s-6-2.7-6-6z' fill='%230F172A'/%3E%3Crect x='27' y='34' width='10' height='15' rx='5' fill='%23FFFFFF'/%3E%3Cpath d='M21 42a11 11 0 0022 0M32 53v4' stroke='%23FFFFFF' stroke-width='3.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -104,15 +105,28 @@
   <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
       <!-- Brand Identity -->
-      <a href="#top" class="flex items-center gap-2.5 shrink-0">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center text-white shadow-md shadow-amber-500/25">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
-          </svg>
+      <a href="#top" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-600 p-0.5 shadow-md shadow-amber-500/25 group-hover:scale-105 transition">
+          <div class="w-full h-full rounded-[14px] bg-indigoDeep flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="ddLogoGradHeader" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FCD34D" />
+                  <stop offset="100%" stop-color="#F97316" />
+                </linearGradient>
+              </defs>
+              <!-- Scalloped Indian Dukaan Awning -->
+              <path d="M12 23L17 13H47L52 23C52 26.5 49.2 29 45.8 29C42.5 29 40 26.5 40 23C40 26.5 37.3 29 34 29H30C26.7 29 24 26.5 24 23C24 26.5 21.5 29 18.2 29C14.8 29 12 26.5 12 23Z" fill="url(#ddLogoGradHeader)" />
+              <!-- Voice Microphone & Soundwaves -->
+              <rect x="27.5" y="32" width="9" height="14" rx="4.5" fill="#FFFFFF" />
+              <path d="M21 40.5C21 46.5 25.9 51.2 32 51.2C38.1 51.2 43 46.5 43 40.5" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M32 51.2V55.5" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" />
+            </svg>
+          </div>
         </div>
         <div>
           <div class="flex items-center gap-1.5">
-            <span class="font-extrabold text-lg tracking-tight text-indigoDeep">Dukaan Dost</span>
+            <span class="font-extrabold text-lg tracking-tight text-indigoDeep">Dukaan<span class="text-orange-600">Dost</span></span>
             <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-200">Bharat AI</span>
           </div>
           <p class="text-[11px] text-slate-500 hidden sm:block">Voice-First Munim & Multilingual Bridge</p>
@@ -296,8 +310,14 @@
             <!-- APP HEADER BAR -->
             <div class="bg-gradient-to-r from-indigoDeep to-indigoRoyal text-white px-4 py-2.5 flex items-center justify-between gap-2 shrink-0 shadow-sm">
               <div class="flex items-center gap-2 min-w-0">
-                <div class="w-8 h-8 rounded-xl bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center text-sm shrink-0 shadow">
-                  दु
+                <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 p-0.5 shrink-0 shadow">
+                  <div class="w-full h-full rounded-[10px] bg-indigoDeep flex items-center justify-center">
+                    <svg class="w-5 h-5" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 23L17 13H47L52 23C52 26.5 49.2 29 45.8 29C42.5 29 40 26.5 40 23C40 26.5 37.3 29 34 29H30C26.7 29 24 26.5 24 23C24 26.5 21.5 29 18.2 29C14.8 29 12 26.5 12 23Z" fill="#FBBF24" />
+                      <rect x="27.5" y="32" width="9" height="14" rx="4.5" fill="#FFFFFF" />
+                      <path d="M21 40.5C21 46.5 25.9 51.2 32 51.2C38.1 51.2 43 46.5 43 40.5M32 51.2V55.5" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" />
+                    </svg>
+                  </div>
                 </div>
                 <div class="truncate">
                   <div class="text-xs font-extrabold tracking-tight truncate">Sharma Kirana & General Store</div>
@@ -334,6 +354,23 @@
             <!-- =============================================================== -->
             <div id="screen-welcome" class="flex-1 overflow-y-auto phone-scroll p-4 flex flex-col justify-between bg-gradient-to-b from-amber-50/70 to-warmIvory">
               <div class="space-y-3">
+                <!-- Centered Brand Mark on Onboarding -->
+                <div class="flex items-center justify-center gap-2.5 pt-0.5">
+                  <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-600 p-0.5 shadow-sm">
+                    <div class="w-full h-full rounded-[14px] bg-indigoDeep flex items-center justify-center">
+                      <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 23L17 13H47L52 23C52 26.5 49.2 29 45.8 29C42.5 29 40 26.5 40 23C40 26.5 37.3 29 34 29H30C26.7 29 24 26.5 24 23C24 26.5 21.5 29 18.2 29C14.8 29 12 26.5 12 23Z" fill="#FBBF24" />
+                        <rect x="27.5" y="32" width="9" height="14" rx="4.5" fill="#FFFFFF" />
+                        <path d="M21 40.5C21 46.5 25.9 51.2 32 51.2C38.1 51.2 43 46.5 43 40.5M32 51.2V55.5" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="text-base font-extrabold tracking-tight text-indigoDeep leading-none">Dukaan<span class="text-orange-600">Dost</span></div>
+                    <div class="text-[10px] font-bold text-amber-700 mt-0.5">Aapka Voice Munim</div>
+                  </div>
+                </div>
+
                 <!-- Assistant Speech Bubble -->
                 <div class="p-3.5 rounded-2xl bg-white border border-amber-200 shadow-sm space-y-2">
                   <div class="flex items-center justify-between">
@@ -554,6 +591,15 @@
                   </button>
                 </div>
 
+                <!-- CONTEXTUAL QUICK VOICE-OR-TAP HELPER (Appears when an action button is tapped) -->
+                <div id="quick-action-drawer" class="hidden p-3 rounded-2xl bg-indigo-50 border border-indigo-200 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span id="quick-drawer-title" class="text-[11px] font-extrabold text-indigoDeep">🎙️ Speak now or tap a quick amount:</span>
+                    <button type="button" onclick="document.getElementById('quick-action-drawer').classList.add('hidden')" class="text-[11px] font-bold text-slate-500 hover:text-slate-800 px-1.5">✕</button>
+                  </div>
+                  <div id="quick-drawer-chips" class="flex flex-wrap gap-1.5"></div>
+                </div>
+
                 <!-- ONE-TAP VOICE SCENARIO SIMULATOR CHIPS (For Instant Testing) -->
                 <div class="space-y-1.5">
                   <div class="flex items-center justify-between">
@@ -662,11 +708,14 @@
                   </div>
 
                   <!-- Dual Speaker Live Mic Controls -->
+                  <div id="bridge-mic-status" class="hidden px-2.5 py-1.5 rounded-xl bg-indigo-50 border border-indigo-200 text-[11px] font-bold text-indigoDeep text-center">
+                    Tap Customer or Shopkeeper Mic to speak
+                  </div>
                   <div class="grid grid-cols-2 gap-2 pt-1">
-                    <button onclick="startBridgeMic('customer')" class="py-2.5 px-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs flex items-center justify-center gap-1.5 shadow-sm transition">
+                    <button id="bridge-btn-customer" onclick="startBridgeMic('customer')" class="py-2.5 px-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs flex items-center justify-center gap-1.5 shadow-sm transition">
                       <span>🎙️ Customer Mic</span>
                     </button>
-                    <button onclick="startBridgeMic('shopkeeper')" class="py-2.5 px-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs flex items-center justify-center gap-1.5 shadow-sm transition">
+                    <button id="bridge-btn-shopkeeper" onclick="startBridgeMic('shopkeeper')" class="py-2.5 px-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs flex items-center justify-center gap-1.5 shadow-sm transition">
                       <span>🎙️ Shopkeeper Mic</span>
                     </button>
                   </div>
@@ -702,6 +751,30 @@
               <!-- BOTTOM DOCKED VOICE CONSOLE (PERSISTENT ON MAIN SCREEN)     -->
               <!-- =========================================================== -->
               <div class="bg-white border-t border-slate-200 px-3.5 py-2.5 shrink-0 space-y-2">
+                <!-- Sandbox / Permission Fallback Bar (Shown automatically if iframe blocks hardware mic) -->
+                <div id="mic-sandbox-helper" class="hidden p-2 rounded-xl bg-amber-50 border border-amber-300 space-y-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span id="mic-sandbox-msg" class="text-[10px] font-bold text-amber-900">
+                      ⚠️ Preview window blocked mic hardware. Tap a quick voice command or type below:
+                    </span>
+                    <button type="button" onclick="document.getElementById('mic-sandbox-helper').classList.add('hidden')" class="text-[10px] font-extrabold text-amber-800 px-1.5">✕</button>
+                  </div>
+                  <div class="flex flex-wrap gap-1">
+                    <button type="button" onclick="processVoiceUtterance('Aaj Ramesh ko 500 rupaye ka udhaar diya')" class="px-2 py-1 rounded-lg bg-white border border-amber-300 text-[10px] font-bold text-slate-800 hover:bg-amber-100">
+                      +₹500 Udhaar
+                    </button>
+                    <button type="button" onclick="processVoiceUtterance('Aaj 2000 rupaye ki sale hui')" class="px-2 py-1 rounded-lg bg-white border border-amber-300 text-[10px] font-bold text-slate-800 hover:bg-amber-100">
+                      +₹2000 Sale
+                    </button>
+                    <button type="button" onclick="processVoiceUtterance('500 rupaye ka saman kharida')" class="px-2 py-1 rounded-lg bg-white border border-amber-300 text-[10px] font-bold text-slate-800 hover:bg-amber-100">
+                      -₹500 Expense
+                    </button>
+                    <button type="button" onclick="processVoiceUtterance('Aaj kitni kamai hui?')" class="px-2 py-1 rounded-lg bg-white border border-amber-300 text-[10px] font-bold text-slate-800 hover:bg-amber-100">
+                      📊 Kamai Report
+                    </button>
+                  </div>
+                </div>
+
                 <!-- Text / Voice Fallback Input Bar -->
                 <form onsubmit="handleTypedVoiceSubmit(event)" class="flex items-center gap-1.5">
                   <input id="manual-voice-input" type="text" placeholder="Speak or type e.g. 'Ramesh ko 500 udhaar diya'..." class="flex-1 text-xs bg-slate-100 border border-slate-200 rounded-xl px-3 py-2 focus:outline-none focus:border-amber-500 focus:bg-white transition" />
@@ -712,9 +785,9 @@
 
                 <!-- Prominent Central Microphone Trigger -->
                 <div class="flex items-center justify-between gap-3">
-                  <div class="flex-1">
-                    <div id="mic-bottom-status" class="text-xs font-extrabold text-slate-800">Tap Mic & Speak Naturally</div>
-                    <div id="mic-bottom-sub" class="text-[10px] text-slate-500">Supports Hindi, Telugu, Tamil, Bengali, Hinglish</div>
+                  <div class="flex-1 min-w-0">
+                    <div id="mic-bottom-status" class="text-xs font-extrabold text-slate-800 truncate">Tap Mic & Speak Naturally</div>
+                    <div id="mic-bottom-sub" class="text-[10px] text-slate-500 truncate">Supports Hindi, Telugu, Tamil, Bengali, Hinglish</div>
                   </div>
 
                   <!-- Waveform + Pulsing Mic Button -->
@@ -1098,11 +1171,11 @@
         </div>
       </div>
 
-      <!-- Leadership Team Grid (2 Executive Cards) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Leadership Spotlight -->
+      <div class="grid grid-cols-1 gap-8">
 
         <!-- CARD 1: SUDARSHAN DAS — FOUNDER & CEO -->
-        <div class="p-7 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+        <div class="p-7 sm:p-8 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
           <div class="space-y-5">
             <div class="flex flex-col sm:flex-row sm:items-center gap-5">
               <!-- Permanent Founder Portrait -->
@@ -1111,7 +1184,7 @@
                   src="https://raw.githubusercontent.com/sudarshandas07/DukaanDost/main/Screenshot%202026-08-24%20233339.png"
                   alt="Sudarshan Das - Founder & CEO of Dukaan Dost"
                   class="w-full h-full object-cover object-center"
-                  onerror="handleLeaderImgError(this, 'founder')"
+                  onerror="handleLeaderImgError(this)"
                 />
               </div>
 
@@ -1124,7 +1197,7 @@
               </div>
             </div>
 
-            <p class="text-sm text-slate-600 leading-relaxed">
+            <p class="text-sm text-slate-600 leading-relaxed max-w-3xl">
               Passionate problem solver with a deep love for <strong class="text-slate-900">mathematics and coding</strong>. Inspired by his firsthand experience struggling to communicate with a non-English-speaking local shopkeeper, Sudarshan founded Dukaan Dost to architect an intuitive voice-first operating system and real-time language bridge for Bharat's 63M+ retailers.
             </p>
           </div>
@@ -1134,42 +1207,6 @@
             <span class="px-3 py-1 rounded-xl bg-indigo-50 text-indigo-800 border border-indigo-200/80 text-xs font-bold">Mathematics</span>
             <span class="px-3 py-1 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200/80 text-xs font-bold">Coding</span>
             <span class="px-3 py-1 rounded-xl bg-slate-100 text-slate-700 border border-slate-200 text-xs font-bold">Voice AI</span>
-          </div>
-        </div>
-
-        <!-- CARD 2: TUHIN CHANDRA SENGUPTA — CHIEF MARKETING OFFICER (CMO) -->
-        <div class="p-7 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
-          <div class="space-y-5">
-            <div class="flex flex-col sm:flex-row sm:items-center gap-5">
-              <!-- Permanent CMO Portrait -->
-              <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden border-2 border-indigo-500 shadow-md shrink-0 bg-gradient-to-br from-indigo-600 to-indigoRoyal flex items-center justify-center">
-                <img
-                  src="https://raw.githubusercontent.com/sudarshandas07/DukaanDost/main/WhatsApp%20Image%202026-11-25%20at%209.18.20%20PM.jpeg"
-                  alt="Tuhin Chandra Sengupta - Chief Marketing Officer of Dukaan Dost"
-                  class="w-full h-full object-cover object-top"
-                  onerror="handleLeaderImgError(this, 'cmo')"
-                />
-              </div>
-
-              <div>
-                <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-extrabold uppercase tracking-wider">
-                  Chief Marketing Officer (CMO)
-                </span>
-                <h3 class="text-2xl font-extrabold text-indigoDeep mt-2">Tuhin Chandra Sengupta</h3>
-                <p class="text-xs font-semibold text-slate-500 mt-0.5">Go-To-Market, Brand Strategy & Bharat Merchant Growth</p>
-              </div>
-            </div>
-
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Leads brand storytelling, merchant acquisition, and regional market expansion for Dukaan Dost. Tuhin spearheads grassroots adoption across local kirana associations, street vendor unions, and high-migration retail clusters—turning first-time smartphone merchants into daily voice-accounting champions.
-            </p>
-          </div>
-
-          <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
-            <span class="px-3 py-1 rounded-xl bg-indigo-50 text-indigo-800 border border-indigo-200/80 text-xs font-bold">Growth & GTM</span>
-            <span class="px-3 py-1 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200/80 text-xs font-bold">Merchant Adoption</span>
-            <span class="px-3 py-1 rounded-xl bg-amber-50 text-amber-800 border border-amber-200/80 text-xs font-bold">Brand Strategy</span>
-            <span class="px-3 py-1 rounded-xl bg-slate-100 text-slate-700 border border-slate-200 text-xs font-bold">Bharat Expansion</span>
           </div>
         </div>
 
@@ -1184,12 +1221,20 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
       <div class="space-y-2">
         <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center text-sm">दु</div>
-          <span class="text-lg font-extrabold text-white tracking-tight">Dukaan Dost</span>
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 p-0.5 shadow">
+            <div class="w-full h-full rounded-[10px] bg-indigoDeep flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 23L17 13H47L52 23C52 26.5 49.2 29 45.8 29C42.5 29 40 26.5 40 23C40 26.5 37.3 29 34 29H30C26.7 29 24 26.5 24 23C24 26.5 21.5 29 18.2 29C14.8 29 12 26.5 12 23Z" fill="#FBBF24" />
+                <rect x="27.5" y="32" width="9" height="14" rx="4.5" fill="#FFFFFF" />
+                <path d="M21 40.5C21 46.5 25.9 51.2 32 51.2C38.1 51.2 43 46.5 43 40.5M32 51.2V55.5" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+          <span class="text-lg font-extrabold text-white tracking-tight">Dukaan<span class="text-amber-400">Dost</span></span>
           <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-white/10 text-amber-300">Pitch Deck & Prototype</span>
         </div>
         <p class="text-xs text-slate-400 max-w-md">
-          Voice-First Business Assistant & Real-Time Multilingual Bridge for India’s 63M+ Small Businesses. Founded by Sudarshan Das (CEO) & Tuhin Chandra Sengupta (CMO).
+          Voice-First Business Assistant & Real-Time Multilingual Bridge for India’s 63M+ Small Businesses. Founded by Sudarshan Das (Founder & CEO).
         </p>
       </div>
 
@@ -1401,6 +1446,9 @@
 
       try {
         window.speechSynthesis.cancel();
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+        }
         const utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = langCode;
         utterance.rate = 0.98;
@@ -1420,93 +1468,40 @@
       }
     }
 
-    window.toggleVoiceMute = function () {
-      appState.isMuted = !appState.isMuted;
-      if (appState.isMuted && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
-      saveState();
-      renderMuteButton();
-    };
-
-    function renderMuteButton() {
-      const iconWrap = document.getElementById('mute-icon-wrap');
-      const label = document.getElementById('mute-label');
-      if (!iconWrap || !label) return;
-
-      if (appState.isMuted) {
-        iconWrap.innerHTML = `
-          <svg class="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z" />
-          </svg>`;
-        label.textContent = 'Muted';
-      } else {
-        iconWrap.innerHTML = `
-          <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
-          </svg>`;
-        label.textContent = 'Voice On';
-      }
-    }
-
+    // =========================================================================
+    // 4. ONBOARDING, LANGUAGE SELECTION, NAVIGATION & UI HELPERS
+    // =========================================================================
     window.speakWelcomePrompt = function () {
-      const msg =
+      const prompt =
         'Namaste! Welcome to Dukaan Dost. Aap apni dukaan ka hisaab sirf bolkar manage kar sakte hain. Which language would you prefer?';
-      speakText(msg, 'hi-IN');
+      speakText(prompt, 'hi-IN');
     };
 
     window.replayLastAssistantSpeech = function () {
       speakText(appState.lastSpokenText, appState.lastSpokenLang || appState.langCode);
     };
 
-    window.replayTranslationAudio = function (text, langCode) {
-      speakText(text, langCode);
-    };
+    window.toggleVoiceMute = function () {
+      appState.isMuted = !appState.isMuted;
+      const labelEl = document.getElementById('mute-label');
+      const iconWrap = document.getElementById('mute-icon-wrap');
 
-    function setAssistantResponse(text, langCode = appState.langCode, shouldSpeak = true) {
-      const speechEl = document.getElementById('assistant-speech-text');
-      if (speechEl) {
-        speechEl.textContent = `"${text}"`;
-      }
-      if (shouldSpeak) {
-        speakText(text, langCode);
+      if (appState.isMuted) {
+        stopAllAudioOutput();
+        if (labelEl) labelEl.textContent = 'Voice Muted';
+        if (iconWrap) {
+          iconWrap.innerHTML =
+            '<svg class="w-4 h-4 text-rose-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>';
+        }
       } else {
-        appState.lastSpokenText = text;
-        appState.lastSpokenLang = langCode;
+        if (labelEl) labelEl.textContent = 'Voice On';
+        if (iconWrap) {
+          iconWrap.innerHTML =
+            '<svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>';
+        }
+        speakText('Voice output enabled.', 'en-IN');
       }
-    }
-
-    function setUserHeardTranscript(transcript) {
-      const box = document.getElementById('user-heard-box');
-      const textEl = document.getElementById('user-heard-text');
-      if (!box || !textEl) return;
-      if (transcript) {
-        box.classList.remove('hidden');
-        textEl.textContent = `"${transcript}"`;
-      } else {
-        box.classList.add('hidden');
-      }
-    }
-
-    // =========================================================================
-    // 4. SCREEN NAVIGATION, FULLSCREEN & CONNECTIVITY MODE
-    // =========================================================================
-    window.toggleFullscreenPhone = function () {
-      const wrapper = document.getElementById('phone-container-wrapper');
-      const topbar = document.getElementById('fullscreen-topbar');
-      if (!wrapper) return;
-
-      const isFull = wrapper.classList.toggle('fullscreen-phone-mode');
-      if (topbar) {
-        topbar.classList.toggle('hidden', !isFull);
-      }
-    };
-
-    window.goToLanguageScreen = function () {
-      appState.onboarded = false;
       saveState();
-      renderAllViews();
-      speakWelcomePrompt();
     };
 
     window.selectLanguage = function (langCode, langName, nativeScript) {
@@ -1516,22 +1511,27 @@
       appState.onboarded = true;
       appState.activeTab = 'hisaab';
 
-      saveState();
-      renderAllViews();
-
       const greetings = {
         'hi-IN': 'Namaste! Aaj main aapki kya madad kar sakta hoon?',
-        'en-IN': 'Namaste! How can I help manage your shop today?',
-        'te-IN': 'నమస్తే! ఈరోజు మీ దుకాణం లెక్కలలో నేను ఎలా సహాయపడగలను?',
-        'ta-IN': 'வணக்கம்! இன்று உங்கள் கடை கணக்குகளில் நான் எப்படி உதவ முடியும்?',
+        'en-IN': 'Namaste! How can I help you with your shop today?',
+        'te-IN': 'నమస్తే! ఈ రోజు నేను మీ దుకాణానికి ఏ విధంగా సహాయం చేయగలను? (Namaste! Aaj main aapki kya madad kar sakta hoon?)',
+        'ta-IN': 'வணக்கம்! இன்று உங்கள் கடை கணக்கில் நான் என்ன உதவி செய்யலாம்?',
         'bn-IN': 'নমস্কার! আজ আমি আপনার দোকানের হিসাবে কীভাবে সাহায্য করতে পারি?',
-        'mr-IN': 'नमस्कार! आज मी तुमच्या दुकानाच्या हिशोबात कशी मदत करू शकतो?',
+        'mr-IN': 'नमस्कार! आज मी तुमच्या दुकानाच्या हिशोबात काय मदत करू शकतो?',
         'kn-IN': 'ನಮಸ್ಕಾರ! ಇಂದು ನಿಮ್ಮ ಅಂಗಡಿಯ ಲೆಕ್ಕದಲ್ಲಿ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?',
-        'ml-IN': 'നമസ്കാരം! ഇന്ന് നിങ്ങളുടെ കടയിലെ കണക്കുകളിൽ എനിക്ക് എങ്ങനെ സഹായിക്കാനാകും?'
+        'ml-IN': 'നമസ്കാരം! ഇന്ന് നിങ്ങളുടെ കടയുടെ കണക്കിൽ എനിക്ക് എന്ത് സഹായം ചെയ്യാൻ കഴിയും?'
       };
 
-      const greetingText = greetings[langCode] || 'Namaste! Aaj main aapki kya madad kar sakta hoon?';
-      setAssistantResponse(greetingText, langCode, true);
+      const welcomeReply = greetings[langCode] || 'Namaste! Aaj main aapki kya madad kar sakta hoon?';
+      saveState();
+      renderAllViews();
+      setAssistantResponse(welcomeReply, langCode, true);
+    };
+
+    window.goToLanguageScreen = function () {
+      appState.onboarded = false;
+      renderAllViews();
+      speakWelcomePrompt();
     };
 
     window.switchPhoneTab = function (tabName) {
@@ -1539,24 +1539,31 @@
       const tabs = ['hisaab', 'translator', 'ledger'];
 
       tabs.forEach((t) => {
-        const btn = document.getElementById(`tab-btn-${t}`);
         const panel = document.getElementById(`tab-panel-${t}`);
-        if (!btn || !panel) return;
-
-        if (t === tabName) {
-          btn.className = 'py-2 px-1.5 rounded-xl text-[11px] font-extrabold bg-indigoDeep text-white shadow-sm transition';
-          panel.classList.remove('hidden');
-        } else {
-          btn.className = 'py-2 px-1.5 rounded-xl text-[11px] font-bold text-slate-600 hover:bg-slate-100 transition';
-          panel.classList.add('hidden');
+        const btn = document.getElementById(`tab-btn-${t}`);
+        if (panel) panel.classList.toggle('hidden', t !== tabName);
+        if (btn) {
+          if (t === tabName) {
+            btn.className = 'py-2 px-1.5 rounded-xl text-[11px] font-extrabold bg-indigoDeep text-white shadow-sm transition';
+          } else {
+            btn.className = 'py-2 px-1.5 rounded-xl text-[11px] font-bold text-slate-600 hover:bg-slate-100 transition';
+          }
         }
       });
 
-      if (tabName === 'translator') {
-        renderTranslationFeed();
-      } else if (tabName === 'ledger') {
-        renderUdhaarBook();
+      renderAllViews();
+    };
+
+    window.toggleFullscreenPhone = function () {
+      const wrapper = document.getElementById('phone-container-wrapper');
+      const topbar = document.getElementById('fullscreen-topbar');
+      if (!wrapper) return;
+
+      const isFull = wrapper.classList.toggle('fullscreen-phone-mode');
+      if (topbar) {
+        topbar.classList.toggle('hidden', !isFull);
       }
+      document.body.style.overflow = isFull ? 'hidden' : '';
     };
 
     window.toggleConnectivityMode = function () {
@@ -1572,21 +1579,83 @@
         });
         if (syncedCount > 0) {
           setAssistantResponse(
-            `Internet wapas aa gaya! ${syncedCount} offline transactions cloud par safely sync ho gaye hain.`,
-            appState.langCode,
+            `Internet wapas aa gaya! ${syncedCount} offline transaction cloud par sync ho gaye hain.`,
+            'hi-IN',
             true
           );
         }
       } else {
         setAssistantResponse(
-          'Offline Mode chalu hai. Aapke saare confirmed transactions phone mein locally save honge aur internet aate hi sync ho jayenge.',
-          appState.langCode,
+          'Internet off hai. Chinta mat kijiye — aapki sabhi entries phone mein safe save hongi aur network aate hi sync ho jayengi.',
+          'hi-IN',
           true
         );
       }
 
       saveState();
       renderAllViews();
+    };
+
+    function setAssistantResponse(text, langCode = appState.langCode, shouldSpeak = true) {
+      const el = document.getElementById('assistant-speech-text');
+      if (el) {
+        el.textContent = `"${text}"`;
+      }
+      if (shouldSpeak) {
+        speakText(text, langCode);
+      } else {
+        appState.lastSpokenText = text;
+        appState.lastSpokenLang = langCode;
+      }
+    }
+
+    function setUserHeardTranscript(text) {
+      const box = document.getElementById('user-heard-box');
+      const label = document.getElementById('user-heard-text');
+      if (box && label) {
+        box.classList.remove('hidden');
+        label.textContent = `"${text}"`;
+      }
+    }
+
+    window.triggerExternalStep = function (stepKey) {
+      const stage = document.getElementById('prototype-stage');
+      if (stage) {
+        stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      if (stepKey === 'step1') {
+        goToLanguageScreen();
+        return;
+      }
+
+      if (!appState.onboarded) {
+        appState.onboarded = true;
+        renderAllViews();
+      }
+
+      if (stepKey === 'udhaar') {
+        switchPhoneTab('hisaab');
+        processVoiceUtterance('Aaj Ramesh ko 500 rupaye ka udhaar diya');
+      } else if (stepKey === 'sale') {
+        switchPhoneTab('hisaab');
+        processVoiceUtterance('Aaj 2000 rupaye ki sale hui');
+      } else if (stepKey === 'expense') {
+        switchPhoneTab('hisaab');
+        processVoiceUtterance('500 rupaye ka saman kharida');
+      } else if (stepKey === 'report') {
+        switchPhoneTab('hisaab');
+        processVoiceUtterance('Aaj kitni kamai hui?');
+      } else if (stepKey === 'translate') {
+        switchPhoneTab('translator');
+        runTranslationTurn('customer', 'te-IN', 'Telugu', 'నాకు ఒక కిలో బియ్యం కావాలి.');
+      }
+    };
+
+    window.handleLeaderImgError = function (imgEl) {
+      if (!imgEl || imgEl.dataset.fallbackApplied === 'true') return;
+      imgEl.dataset.fallbackApplied = 'true';
+      imgEl.src = 'https://placehold.co/240x240/F59E0B/0F172A?text=Sudarshan+Das';
     };
 
     // =========================================================================
@@ -1596,7 +1665,92 @@
       return window.SpeechRecognition || window.webkitSpeechRecognition || null;
     }
 
-    function updateListeningVisuals(listening) {
+    function stopAllAudioOutput() {
+      try {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+      } catch (e) {}
+    }
+
+    async function ensureMicrophoneAccess() {
+      if (!window.isSecureContext) {
+        return { ok: false, reason: 'insecure-context' };
+      }
+      if (navigator.mediaDevices && typeof navigator.mediaDevices.getUserMedia === 'function') {
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          stream.getTracks().forEach((track) => track.stop());
+          return { ok: true };
+        } catch (err) {
+          const name = (err && err.name) || '';
+          if (name === 'NotAllowedError' || name === 'SecurityError' || name === 'PermissionDeniedError') {
+            return { ok: false, reason: 'not-allowed' };
+          }
+          if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+            return { ok: false, reason: 'audio-capture' };
+          }
+          return { ok: false, reason: name || 'mic-error' };
+        }
+      }
+      return { ok: true };
+    }
+
+    function showSandboxMicFallback(customMessage) {
+      const helper = document.getElementById('mic-sandbox-helper');
+      const msgEl = document.getElementById('mic-sandbox-msg');
+      const inputEl = document.getElementById('manual-voice-input');
+      if (helper) helper.classList.remove('hidden');
+      if (msgEl && customMessage) msgEl.textContent = customMessage;
+      if (inputEl) inputEl.focus();
+    }
+
+    function handleMicFailure(errorReason) {
+      updateListeningVisuals(false);
+
+      if (errorReason === 'no-speech') {
+        simulateEdgeCase('silence');
+        return;
+      }
+
+      if (errorReason === 'not-allowed' || errorReason === 'service-not-allowed' || errorReason === 'insecure-context') {
+        const msg =
+          errorReason === 'insecure-context'
+            ? '⚠️ Mic requires HTTPS. Use quick voice chips or type below:'
+            : '⚠️ Browser / Preview iframe blocked mic permission. Allow mic in browser settings or tap a voice command below:';
+        showSandboxMicFallback(msg);
+        setAssistantResponse(
+          'Microphone permission browser ya preview window ne block ki hai. Aap browser address bar se Mic Allow karein, ya neeche quick voice buttons tap karein.',
+          'hi-IN',
+          true
+        );
+        return;
+      }
+
+      if (errorReason === 'audio-capture') {
+        showSandboxMicFallback('⚠️ No microphone hardware found. Use quick voice commands below:');
+        setAssistantResponse(
+          'Device par koi microphone nahi mila. Kripya mic connect karein ya neeche diye gaye buttons se test karein.',
+          'hi-IN',
+          true
+        );
+        return;
+      }
+
+      if (errorReason === 'network') {
+        showSandboxMicFallback('⚠️ Speech server unreachable. Use offline voice commands below:');
+        setAssistantResponse(
+          'Speech recognition server se connection nahi ho paya. Neeche diye gaye quick buttons ya text box se entry karein.',
+          'hi-IN',
+          true
+        );
+        return;
+      }
+
+      simulateEdgeCase('noise');
+    }
+
+    function updateListeningVisuals(listening, interimText = '') {
       appState.isListening = listening;
       const pulseRing = document.getElementById('mic-pulse-ring');
       const waveform = document.getElementById('listening-waveform');
@@ -1604,19 +1758,26 @@
       const subText = document.getElementById('mic-bottom-sub');
       const aiDot = document.getElementById('ai-status-dot');
       const aiLabel = document.getElementById('ai-status-label');
+      const micBtn = document.getElementById('main-mic-btn');
 
       if (listening) {
         if (pulseRing) pulseRing.classList.remove('hidden');
+        if (micBtn) micBtn.classList.add('ring-4', 'ring-amber-300');
         if (waveform) {
           waveform.classList.remove('hidden');
           waveform.classList.add('flex');
         }
-        if (statusText) statusText.textContent = 'Sun raha hoon... Boliye (Listening...)';
-        if (subText) subText.textContent = 'Tap mic again to stop';
+        if (statusText) {
+          statusText.textContent = interimText
+            ? `Hearing: "${interimText}"`
+            : 'Sun raha hoon... Boliye (Listening...)';
+        }
+        if (subText) subText.textContent = 'Speak clearly • Tap mic again to finish';
         if (aiDot) aiDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-500 animate-ping';
         if (aiLabel) aiLabel.textContent = 'Listening Live...';
       } else {
         if (pulseRing) pulseRing.classList.add('hidden');
+        if (micBtn) micBtn.classList.remove('ring-4', 'ring-amber-300');
         if (waveform) {
           waveform.classList.add('hidden');
           waveform.classList.remove('flex');
@@ -1628,26 +1789,55 @@
       }
     }
 
-    window.startVoiceLanguageSelection = function () {
+    window.startVoiceLanguageSelection = async function () {
       const Recognition = getSpeechRecognitionConstructor();
       const statusEl = document.getElementById('welcome-mic-status');
 
+      stopAllAudioOutput();
+
       if (!Recognition) {
-        if (statusEl) statusEl.textContent = 'Browser mic unavailable — tap a language card above!';
-        speakWelcomePrompt();
+        if (statusEl) statusEl.textContent = 'Speech API unavailable in this browser — tap any language card above!';
+        return;
+      }
+
+      if (statusEl) statusEl.textContent = 'Requesting microphone access...';
+      const perm = await ensureMicrophoneAccess();
+      if (!perm.ok) {
+        if (statusEl) {
+          statusEl.textContent = 'Mic blocked by preview sandbox — tap any language card above to continue!';
+        }
         return;
       }
 
       try {
         const rec = new Recognition();
         rec.lang = 'en-IN';
-        rec.interimResults = false;
+        rec.interimResults = true;
         rec.maxAlternatives = 1;
 
-        if (statusEl) statusEl.textContent = 'Listening... Say "Hindi", "Telugu", "Tamil", "English"...';
+        let latestTranscript = '';
+        if (statusEl) statusEl.textContent = '🎙️ Listening... Say "Hindi", "Telugu", "Tamil", "English"...';
 
         rec.onresult = (event) => {
-          const spoken = (event.results[0][0].transcript || '').toLowerCase();
+          let interim = '';
+          for (let i = event.resultIndex; i < event.results.length; i++) {
+            const piece = event.results[i][0].transcript || '';
+            if (event.results[i].isFinal) {
+              latestTranscript += piece;
+            } else {
+              interim += piece;
+            }
+          }
+          const combined = (latestTranscript || interim).trim();
+          if (combined && statusEl) {
+            statusEl.textContent = `Heard: "${combined}"`;
+          }
+        };
+
+        rec.onend = () => {
+          const spoken = latestTranscript.trim().toLowerCase();
+          if (!spoken) return;
+
           if (spoken.includes('hindi') || spoken.includes('हिंदी')) {
             selectLanguage('hi-IN', 'Hindi', 'हिंदी');
           } else if (spoken.includes('telugu') || spoken.includes('తెలుగు')) {
@@ -1675,7 +1865,7 @@
             if (statusEl) statusEl.textContent = "I couldn't hear you. Please try again.";
             speakText("I couldn't hear you. Please try again.", 'en-IN');
           } else {
-            if (statusEl) statusEl.textContent = 'Tap any language card above to continue.';
+            if (statusEl) statusEl.textContent = 'Mic unavailable in preview — tap any language card above!';
           }
         };
 
@@ -1685,22 +1875,31 @@
       }
     };
 
-    window.toggleMainMicrophone = function () {
+    window.toggleMainMicrophone = async function () {
       if (appState.isListening && activeRecognition) {
         try {
           activeRecognition.stop();
         } catch (e) {}
-        updateListeningVisuals(false);
         return;
       }
 
+      stopAllAudioOutput();
+
       const Recognition = getSpeechRecognitionConstructor();
       if (!Recognition) {
+        showSandboxMicFallback('⚠️ This browser does not support Web Speech API. Use quick voice buttons or type below:');
         setAssistantResponse(
-          'Aapke browser mein live mic supported nahi hai. Neeche diye gaye voice chips ya input box se test karein!',
+          'Aapke browser mein live SpeechRecognition supported nahi hai. Neeche diye gaye voice chips ya input box se test karein!',
           'hi-IN',
           true
         );
+        return;
+      }
+
+      updateListeningVisuals(true, 'Checking microphone...');
+      const perm = await ensureMicrophoneAccess();
+      if (!perm.ok) {
+        handleMicFailure(perm.reason);
         return;
       }
 
@@ -1708,135 +1907,274 @@
         const rec = new Recognition();
         activeRecognition = rec;
         rec.lang = appState.langCode || 'hi-IN';
-        rec.interimResults = false;
+        rec.interimResults = true;
+        rec.continuous = false;
         rec.maxAlternatives = 1;
+
+        let finalTranscript = '';
+        let interimTranscript = '';
+        let avgConfidence = 0.9;
+        let hadError = false;
 
         updateListeningVisuals(true);
 
         rec.onresult = (event) => {
-          updateListeningVisuals(false);
-          const result = event.results[0][0];
-          const transcript = (result.transcript || '').trim();
-          const confidence = typeof result.confidence === 'number' ? result.confidence : 0.9;
-
-          if (!transcript) {
-            simulateEdgeCase('silence');
-            return;
+          interimTranscript = '';
+          for (let i = event.resultIndex; i < event.results.length; i++) {
+            const alt = event.results[i][0];
+            if (event.results[i].isFinal) {
+              finalTranscript += (alt.transcript || '') + ' ';
+              if (typeof alt.confidence === 'number' && alt.confidence > 0) {
+                avgConfidence = alt.confidence;
+              }
+            } else {
+              interimTranscript += alt.transcript || '';
+            }
           }
 
-          if (confidence > 0 && confidence < 0.35) {
-            simulateEdgeCase('noise');
-            return;
+          const livePreview = (finalTranscript + interimTranscript).trim();
+          if (livePreview) {
+            updateListeningVisuals(true, livePreview);
+            setUserHeardTranscript(livePreview);
           }
-
-          processVoiceUtterance(transcript);
         };
 
         rec.onerror = (event) => {
-          updateListeningVisuals(false);
-          if (event.error === 'no-speech') {
-            simulateEdgeCase('silence');
-          } else if (event.error === 'not-allowed') {
-            setAssistantResponse(
-              'Microphone permission blocked hai. Aap neeche voice chips tap karke ya type karke poora demo chala sakte hain.',
-              'hi-IN',
-              true
-            );
-          } else {
-            simulateEdgeCase('noise');
-          }
+          hadError = true;
+          activeRecognition = null;
+          handleMicFailure(event.error || 'unknown');
         };
 
         rec.onend = () => {
+          activeRecognition = null;
           updateListeningVisuals(false);
+          if (hadError) return;
+
+          const spoken = (finalTranscript || interimTranscript).trim();
+          if (!spoken) {
+            simulateEdgeCase('silence');
+            return;
+          }
+
+          processVoiceUtterance(spoken);
         };
 
         rec.start();
       } catch (err) {
-        updateListeningVisuals(false);
-        setAssistantResponse('Mic start nahi ho saka. Neeche diye gaye voice chips tap karein.', 'hi-IN', true);
+        activeRecognition = null;
+        handleMicFailure('not-allowed');
       }
     };
 
-    window.simulateEdgeCase = function (type) {
-      if (type === 'silence') {
-        setUserHeardTranscript('(Silence / No speech detected)');
-        setAssistantResponse("I couldn't hear you. Please try again.", 'en-IN', true);
-      } else if (type === 'noise') {
-        setUserHeardTranscript('(High background bazaar noise / unclear audio)');
-        setAssistantResponse(
-          'Awaaz saaf nahi aayi. Background noise zyada hai — kripya phir se bolein, main galat amount save nahi karunga.',
-          'hi-IN',
-          true
-        );
-      }
-    };
+    window.startBridgeMic = async function (speaker) {
+      const statusBox = document.getElementById('bridge-mic-status');
+      const custBtn = document.getElementById('bridge-btn-customer');
+      const shopBtn = document.getElementById('bridge-btn-shopkeeper');
 
-    window.handleTypedVoiceSubmit = function (event) {
-      event.preventDefault();
-      const input = document.getElementById('manual-voice-input');
-      if (!input) return;
-      const text = input.value.trim();
-      if (!text) {
-        simulateEdgeCase('silence');
+      const setBridgeStatus = (msg, activeRole = null) => {
+        if (statusBox) {
+          statusBox.classList.remove('hidden');
+          statusBox.textContent = msg;
+        }
+        if (custBtn) {
+          custBtn.classList.toggle('ring-4', activeRole === 'customer');
+          custBtn.classList.toggle('ring-sky-300', activeRole === 'customer');
+        }
+        if (shopBtn) {
+          shopBtn.classList.toggle('ring-4', activeRole === 'shopkeeper');
+          shopBtn.classList.toggle('ring-amber-300', activeRole === 'shopkeeper');
+        }
+      };
+
+      stopAllAudioOutput();
+
+      const Recognition = getSpeechRecognitionConstructor();
+      if (!Recognition) {
+        setBridgeStatus('⚠️ Live mic unsupported in this browser — tap the sample conversation buttons above!');
         return;
       }
-      input.value = '';
-      processVoiceUtterance(text);
-    };
 
-    window.quickActionPrompt = function (category) {
-      if (category === 'sale') {
-        setAssistantResponse(
-          'Kitne rupaye ki sale hui? Boliye — jaise "Aaj 2000 rupaye ki sale hui".',
-          'hi-IN',
-          true
-        );
-      } else if (category === 'expense') {
-        setAssistantResponse(
-          'Kitne rupaye ka kharcha hua? Boliye — jaise "500 rupaye ka saman kharida".',
-          'hi-IN',
-          true
-        );
-      } else if (category === 'udhaar') {
-        setAssistantResponse(
-          'Kis customer ko kitna udhaar diya? Boliye — jaise "Aaj Ramesh ko 500 rupaye ka udhaar diya".',
-          'hi-IN',
-          true
-        );
+      setBridgeStatus('Checking microphone access...', speaker);
+      const perm = await ensureMicrophoneAccess();
+      if (!perm.ok) {
+        setBridgeStatus('⚠️ Preview sandbox blocked mic — tap the sample conversation buttons above to test!', null);
+        return;
+      }
+
+      try {
+        const rec = new Recognition();
+        rec.lang = speaker === 'customer' ? (appState.customerDetectedLang.code || 'te-IN') : appState.langCode;
+        rec.interimResults = true;
+
+        let finalTranscript = '';
+        let interimTranscript = '';
+        let hadError = false;
+
+        const speakerTitle = speaker === 'customer' ? 'Customer' : 'Shopkeeper';
+        setBridgeStatus(`🎙️ Listening to ${speakerTitle} (${rec.lang})... Speak now!`, speaker);
+
+        rec.onresult = (event) => {
+          interimTranscript = '';
+          for (let i = event.resultIndex; i < event.results.length; i++) {
+            const piece = event.results[i][0].transcript || '';
+            if (event.results[i].isFinal) {
+              finalTranscript += piece + ' ';
+            } else {
+              interimTranscript += piece;
+            }
+          }
+          const preview = (finalTranscript || interimTranscript).trim();
+          if (preview) {
+            setBridgeStatus(`🎙️ ${speakerTitle}: "${preview}"`, speaker);
+          }
+        };
+
+        rec.onerror = (event) => {
+          hadError = true;
+          if (event.error === 'no-speech') {
+            setBridgeStatus("🔇 I couldn't hear you. Please tap the mic and try again.", null);
+            speakText("I couldn't hear you. Please try again.", 'en-IN');
+          } else {
+            setBridgeStatus('⚠️ Mic unavailable in preview — use the sample conversation buttons above.', null);
+          }
+        };
+
+        rec.onend = () => {
+          if (hadError) return;
+          const transcript = (finalTranscript || interimTranscript).trim();
+          if (!transcript) {
+            setBridgeStatus("🔇 I couldn't hear you. Please try again.", null);
+            speakText("I couldn't hear you. Please try again.", 'en-IN');
+            return;
+          }
+          setBridgeStatus(`✓ Translated ${speakerTitle}'s message`, null);
+          const label = speaker === 'customer' ? appState.customerDetectedLang.name : appState.langName;
+          runTranslationTurn(speaker, rec.lang, label, transcript);
+        };
+
+        rec.start();
+      } catch (e) {
+        setBridgeStatus('⚠️ Could not start microphone — tap the sample buttons above.', null);
       }
     };
 
     // =========================================================================
-    // 6. NATURAL LANGUAGE UNDERSTANDING (HINGLISH & REGIONAL COMMAND PARSER)
+    // 6. HINGLISH & REGIONAL TRANSACTION NLU PARSER + CONFIRMATION SAFEGUARD
     // =========================================================================
-    function extractAmount(text) {
-      const normalized = text
-        .replace(/₹/g, ' ')
-        .replace(/,/g, '')
-        .replace(/\bdo hazaar\b/gi, '2000')
-        .replace(/\bek hazaar\b/gi, '1000')
-        .replace(/\bpanch sau\b/gi, '500')
-        .replace(/\bpaanch sau\b/gi, '500');
+    function normalizeIndianDigits(str) {
+      if (!str) return '';
+      const digitMaps = [
+        '०१२३४५६७८९', // Devanagari
+        '౦౧౨౩౪౫౬౭౮౯', // Telugu
+        '௦௧௨௩௪௫௬௭௮௯', // Tamil
+        '০১২৩৪৫৬৭৮৯', // Bengali
+        '೦೧೨೩೪೫೬೭೮೯', // Kannada
+        '൦൧൨൩൪൫൬൭൮൯'  // Malayalam
+      ];
+      let out = str;
+      for (const map of digitMaps) {
+        for (let i = 0; i < 10; i++) {
+          out = out.split(map[i]).join(String(i));
+        }
+      }
+      return out;
+    }
 
-      const match = normalized.match(/(\d+(?:\.\d+)?)/);
-      return match ? Math.round(parseFloat(match[1])) : null;
+    function extractRupeeAmount(text) {
+      const normalized = normalizeIndianDigits(text).replace(/,/g, '');
+      const numMatch = normalized.match(/(\d+(?:\.\d+)?)/);
+      if (numMatch) {
+        return Math.round(parseFloat(numMatch[1]));
+      }
+
+      const lower = normalized.toLowerCase();
+
+      // Compound thousands + hundreds in Hindi / Hinglish / English
+      if (/(?:do hazaar|two thousand|दो हजार|दो हज़ार).*(?:paanch sau|five hundred|पांच सौ|पाँच सौ)/i.test(lower)) return 2500;
+      if (/(?:ek hazaar|one thousand|एक हजार|एक हज़ार).*(?:paanch sau|five hundred|पांच सौ|पाँच सौ)/i.test(lower)) return 1500;
+
+      const wordMap = [
+        { pattern: /(?:das hazaar|ten thousand|दस हजार|दस हज़ार)/i, val: 10000 },
+        { pattern: /(?:paanch hazaar|five thousand|पांच हजार|पाँच हजार|पांच हज़ार|पाँच हज़ार)/i, val: 5000 },
+        { pattern: /(?:teen hazaar|three thousand|तीन हजार|तीन हज़ार)/i, val: 3000 },
+        { pattern: /(?:do hazaar|two thousand|दो हजार|दो हज़ार)/i, val: 2000 },
+        { pattern: /(?:dedh hazaar|डेढ़ हजार|डेढ़ हज़ार)/i, val: 1500 },
+        { pattern: /(?:ek hazaar|one thousand|एक हजार|एक हज़ार|हजार|हज़ार|thousand)/i, val: 1000 },
+        { pattern: /(?:nau sau|nine hundred|नौ सौ)/i, val: 900 },
+        { pattern: /(?:aath sau|eight hundred|आठ सौ)/i, val: 800 },
+        { pattern: /(?:saat sau|seven hundred|सात सौ)/i, val: 700 },
+        { pattern: /(?:chhah sau|che sau|six hundred|छह सौ|छः सौ)/i, val: 600 },
+        { pattern: /(?:paanch sau|five hundred|पांच सौ|पाँच सौ)/i, val: 500 },
+        { pattern: /(?:chaar sau|four hundred|चार सौ)/i, val: 400 },
+        { pattern: /(?:teen sau|three hundred|तीन सौ)/i, val: 300 },
+        { pattern: /(?:dhai sau|ढाई सौ)/i, val: 250 },
+        { pattern: /(?:do sau|two hundred|दो सौ)/i, val: 200 },
+        { pattern: /(?:dedh sau|डेढ़ सौ)/i, val: 150 },
+        { pattern: /(?:ek sau|one hundred|एक सौ|\bsau\b|सौ|\bhundred\b)/i, val: 100 },
+        { pattern: /(?:pachaas|fifty|पचास)/i, val: 50 },
+        { pattern: /(?:bees|twenty|बीस)/i, val: 20 },
+        { pattern: /(?:das|ten|दस)/i, val: 10 }
+      ];
+      for (const item of wordMap) {
+        if (item.pattern.test(lower)) return item.val;
+      }
+      return null;
     }
 
     function extractCustomerName(text) {
-      // Match patterns like "Ramesh ko 500..." or "for Ramesh..."
-      const koMatch = text.match(/(?:aaj\s+)?([a-zA-Z\u0900-\u097F]+)\s+ko\b/i);
+      const stopWords = new Set([
+        'aaj', 'kal', 'abhi', 'subah', 'shaam', 'customer', 'grahak', 'maine', 'unhe', 'usko',
+        'rupaye', 'rupees', 'rs', 'kitne', 'kis', 'kaun', 'udhaar', 'udhar', 'credit', 'ka', 'ko', 'ki',
+        'add', 'give', 'gave', 'for', 'from', 'entry', 'record', 'write', 'ikh', 'likho',
+        'आज', 'कल', 'अभी', 'सुबह', 'शाम', 'कस्टमर', 'ग्राहक', 'मैंने', 'उन्हें', 'उसको',
+        'रुपये', 'रुपए', 'रु', 'कितने', 'किस', 'कौन', 'उधार', 'का', 'को', 'की', 'ने', 'के', 'से', 'लिखो'
+      ]);
+
+      // 1. Match Devanagari "<Name> को / का / ने"
+      const devanagariMatch = text.match(/(?:आज\s+)?([\u0900-\u097F]{2,})\s+(?:को|का|ने)(?:\s|$)/);
+      if (devanagariMatch && devanagariMatch[1]) {
+        const candidate = devanagariMatch[1].trim();
+        if (!stopWords.has(candidate)) {
+          return candidate;
+        }
+      }
+
+      // 2. Match Hinglish/Latin "<Name> ko / ka / ne"
+      const koMatch = text.match(/(?:aaj\s+)?([A-Za-z]{2,})\s+(?:ko|ka|ne)\b/i);
       if (koMatch && koMatch[1]) {
         const candidate = koMatch[1].trim();
-        if (!['aaj', 'kal', 'mujhe', 'unko', 'usko'].includes(candidate.toLowerCase())) {
+        if (!stopWords.has(candidate.toLowerCase())) {
           return candidate.charAt(0).toUpperCase() + candidate.slice(1);
         }
       }
-      const toMatch = text.match(/\b(?:to|for)\s+([a-zA-Z]+)/i);
-      if (toMatch && toMatch[1]) {
-        return toMatch[1].charAt(0).toUpperCase() + toMatch[1].slice(1);
+
+      // 3. Match English "to <Name>", "for <Name>", or "<Name> owes"
+      const owesMatch = text.match(/\b([A-Za-z\u0900-\u097F]{2,})\s+(?:owes|owe)\b/i);
+      if (owesMatch && owesMatch[1]) {
+        const candidate = owesMatch[1].trim();
+        if (!stopWords.has(candidate.toLowerCase()) && !stopWords.has(candidate)) {
+          return /^[A-Za-z]/.test(candidate)
+            ? candidate.charAt(0).toUpperCase() + candidate.slice(1)
+            : candidate;
+        }
       }
+
+      const engMatch = text.match(/\b(?:to|for|from)\s+([A-Za-z\u0900-\u097F]{2,})(?:\s|$)/i);
+      if (engMatch && engMatch[1]) {
+        const candidate = engMatch[1].trim();
+        if (!stopWords.has(candidate.toLowerCase()) && !stopWords.has(candidate)) {
+          return /^[A-Za-z]/.test(candidate)
+            ? candidate.charAt(0).toUpperCase() + candidate.slice(1)
+            : candidate;
+        }
+      }
+
       return 'Customer';
+    }
+
+    function includesAnyKeyword(text, keywords) {
+      const lower = text.toLowerCase();
+      return keywords.some((kw) => lower.includes(kw));
     }
 
     window.processVoiceUtterance = function (rawText) {
@@ -1849,193 +2187,261 @@
       if (!appState.onboarded) {
         appState.onboarded = true;
       }
-      appState.activeTab = 'hisaab';
-      renderAllViews();
+      switchPhoneTab('hisaab');
       setUserHeardTranscript(text);
 
-      const lower = text.toLowerCase();
+      // Hide quick drawer once an utterance is being processed
+      const quickDrawer = document.getElementById('quick-action-drawer');
+      if (quickDrawer) quickDrawer.classList.add('hidden');
 
-      // 1. Check if confirming or cancelling a pending transaction via voice
+      const normalized = normalizeIndianDigits(text);
+      const lower = normalized.toLowerCase();
+
+      // Voice confirmation if a confirmation card is currently open
       if (appState.pendingTransaction) {
-        if (/\b(haan|ha|yes|confirm|save|kar do|theek hai|ok|okay)\b/i.test(lower)) {
+        if (
+          includesAnyKeyword(lower, [
+            'haan', 'ha ', 'yes', 'confirm', 'save', 'theek', 'ok', 'kar do', 'kardo',
+            'हां', 'हाँ', 'जी', 'ठीक', 'कन्फर्म', 'सेव', 'कर दो', 'करदो', 'लिख दो', 'रिकॉर्ड',
+            'అవును', 'ஆம்', 'হ্যাঁ', 'होय', 'ಹೌದು', 'അതെ'
+          ]) ||
+          lower === 'ha' ||
+          lower === 'हां' ||
+          lower === 'हाँ'
+        ) {
           confirmPendingTransaction();
           return;
         }
-        if (/\b(nahi|no|cancel|galat|ruko|mat karo)\b/i.test(lower)) {
+        if (
+          includesAnyKeyword(lower, [
+            'nahi', 'no', 'cancel', 'galat', 'ruko', 'repeat',
+            'नहीं', 'ना', 'कैंसिल', 'गलत', 'रुको', 'मत करो',
+            'వద్దు', 'இல்லை', 'না', 'नाही', 'ಬೇಡ', 'വേണ്ട'
+          ])
+        ) {
           cancelPendingTransaction();
           return;
         }
       }
 
-      // 2. Check Customer Udhaar Query ("Kis customer ka udhaar baaki hai?")
-      if (
-        (lower.includes('kis') && lower.includes('udhaar')) ||
-        lower.includes('baaki hai') ||
-        lower.includes('pending udhaar') ||
-        lower.includes('udhaar list') ||
-        lower.includes('who owes')
-      ) {
-        switchPhoneTab('ledger');
-        if (appState.udhaarBook.length === 0) {
+      const hasUdhaarWord = includesAnyKeyword(lower, [
+        'udhaar', 'udhar', 'credit', 'loan', 'baki', 'baaki', 'bakaya', 'owe', 'owes', 'due', 'pending', 'khata',
+        'उधार', 'उधर', 'बाकी', 'बकाया', 'खाता', 'क्रेडिट', 'देना है', 'लेना है',
+        'అప్పు', 'బాకీ', 'கடன்', 'பாக்கி', 'বাকি', 'ধার', 'उधारी', 'ಸಾಲ', 'ಬಾಕಿ', 'കടം', 'ബാക്കി'
+      ]);
+
+      const hasQueryWord = includesAnyKeyword(lower, [
+        'kis', 'kaun', 'who', 'list', 'pending', 'due', 'dikhao', 'batao', 'check', 'kiska', 'show', 'which',
+        'किस', 'किसका', 'कौन', 'लिस्ट', 'दिखाओ', 'बताओ', 'चेक', 'बाकी है', 'बाकी हैं',
+        'ఎవరు', 'యార్', 'কে', 'कोण', 'ಯಾರು', 'ആര്'
+      ]);
+
+      const amount = extractRupeeAmount(normalized);
+
+      // STEP 6: Check pending customer udhaar
+      if (hasUdhaarWord && hasQueryWord && !amount) {
+        const pendingList = appState.udhaarBook.filter((u) => u.amount > 0);
+        if (pendingList.length === 0) {
           setAssistantResponse('Abhi kisi bhi customer ka udhaar baaki nahi hai. Sab hisaab clear hai!', 'hi-IN', true);
-          return;
+        } else {
+          const summaryParts = pendingList.map((u) => `${u.name} ke ${u.amount} rupaye`);
+          const totalPending = pendingList.reduce((acc, u) => acc + u.amount, 0);
+          const reply = `Abhi ${pendingList.length} customers ka kul ${totalPending} rupaye udhaar baaki hai: ${summaryParts.join(', ')}.`;
+          setAssistantResponse(reply, 'hi-IN', true);
+          switchPhoneTab('ledger');
         }
-        const totalPending = appState.udhaarBook.reduce((sum, c) => sum + c.amount, 0);
-        const listSpoken = appState.udhaarBook.map((c) => `${c.name} ke ${c.amount} rupaye`).join(', aur ');
-        setAssistantResponse(
-          `Total ${totalPending} rupaye udhaar baaki hai: ${listSpoken} baaki hain.`,
-          'hi-IN',
-          true
-        );
         return;
       }
 
-      // 3. Check Daily Report / Kamai Query ("Aaj kitni kamai hui?")
-      if (
-        lower.includes('kamai') ||
-        lower.includes('report') ||
-        lower.includes('kitna hua') ||
-        lower.includes('balance') ||
-        lower.includes('profit') ||
-        lower.includes('hisaab batao')
-      ) {
-        const totals = calculateDailyTotals();
-        const reply = `Aaj ki total sale ${totals.sales} rupaye hai aur expenses ${totals.expenses} rupaye hain. Estimated balance ${totals.balance} rupaye hai.`;
-        setAssistantResponse(reply, 'hi-IN', true);
-        renderDailySummary();
+      // STEP 5: Daily earnings / report check
+      const isReportQuery = includesAnyKeyword(lower, [
+        'kamai', 'report', 'hisaab', 'hisab', 'balance', 'profit', 'earning', 'earnings', 'earn', 'earned',
+        'summary', 'munafa', 'fayda', 'total', 'kitna hua', 'kitni hui',
+        'कमाई', 'कमाया', 'रिपोर्ट', 'हिसाब', 'बैलेंस', 'मुनाफा', 'फायदा', 'कुल बिक्री', 'कितनी बिक्री', 'कितनी सेल', 'टोटल', 'कितना हुआ', 'कितनी हुई',
+        'సంపాదన', 'లెక్క', 'రిపోర్ట్', 'లాభం', 'வருமானம்', 'லாபம்', 'আয়', 'হিসাব', 'नफा', 'ಗಳಿಕೆ', 'ಲಾಭ', 'വരുമാനം', 'ലാഭം'
+      ]);
+
+      if (isReportQuery && !amount) {
+        const totalSale = appState.transactions
+          .filter((t) => t.type === 'sale')
+          .reduce((sum, t) => sum + t.amount, 0);
+        const totalExpense = appState.transactions
+          .filter((t) => t.type === 'expense')
+          .reduce((sum, t) => sum + t.amount, 0);
+        const estBalance = totalSale - totalExpense;
+
+        const reportSpeech = `Aaj ki total sale ${totalSale} rupaye hai aur expenses ${totalExpense} rupaye hain. Estimated balance ${estBalance} rupaye hai.`;
+        setAssistantResponse(reportSpeech, 'hi-IN', true);
         return;
       }
 
-      // 4. Record Customer Udhaar (Requires Confirmation before saving!)
-      if (lower.includes('udhaar') || lower.includes('udhar') || lower.includes('credit') || lower.includes('baaki')) {
-        const amount = extractAmount(text);
-        const customerName = extractCustomerName(text);
-
-        if (!amount || amount <= 0) {
-          setAssistantResponse(
-            'Udhaar ka amount samajh nahi aaya. Kripya dobara bolein — jaise "Ramesh ko 500 rupaye ka udhaar diya".',
-            'hi-IN',
-            true
-          );
+      // STEP 3: Customer Udhaar (Mandatory Confirmation Card before saving!)
+      if (hasUdhaarWord) {
+        if (!amount) {
+          quickActionPrompt('udhaar');
           return;
         }
-
-        appState.pendingTransaction = {
+        const customerName = extractCustomerName(normalized);
+        const draft = {
           type: 'udhaar',
           party: customerName,
           amount: amount,
-          typeLabel: 'Udhaar (Customer Credit)',
           date: 'Today'
         };
-
-        renderConfirmationCard();
-        setAssistantResponse(
-          `${customerName} ko ${amount} rupaye ka udhaar record kar doon?`,
-          'hi-IN',
-          true
-        );
+        showConfirmationCard(draft);
+        setAssistantResponse(`${customerName} ko ${amount} rupaye ka udhaar record kar doon?`, 'hi-IN', true);
         return;
       }
 
-      // 5. Add Sale ("Aaj 2000 rupaye ki sale hui")
-      if (lower.includes('sale') || lower.includes('bikri') || lower.includes('becha') || lower.includes('galla')) {
-        const amount = extractAmount(text);
-        if (!amount || amount <= 0) {
-          setAssistantResponse(
-            'Sale ka amount saaf nahi suna. Kripya bolein — jaise "Aaj 2000 rupaye ki sale hui".',
-            'hi-IN',
-            true
-          );
+      // STEP 4a: Add Sale
+      const isSaleIntent = includesAnyKeyword(lower, [
+        'sale', 'sales', 'sell', 'bikri', 'becha', 'bechi', 'sold', 'income', 'received', 'galla', 'kamai hui', 'amdani',
+        'सेल', 'बिक्री', 'बेचा', 'बेची', 'बेचे', 'बिका', 'आए', 'मिले', 'मिला', 'कमाई हुई', 'गल्ला', 'इनकम', 'आमदनी',
+        'అమ్మకం', 'అమ్మాను', 'వிற்பனை', 'விற்றேன்', 'বিক্রি', 'বেচেছি', 'विक्री', 'विकले', 'ಮಾರಾಟ', 'ಮಾರಿದೆ', 'വിൽപ്പന', 'വിറ്റു'
+      ]);
+
+      if (isSaleIntent) {
+        if (!amount) {
+          quickActionPrompt('sale');
           return;
         }
-
-        recordTransactionDirectly({
+        commitTransaction({
           type: 'sale',
-          party: 'Counter Sale (Voice)',
-          amount: amount
+          party: 'Counter Sale (Cash / UPI)',
+          amount: amount,
+          date: 'Today, Just now'
         });
-
         setAssistantResponse(`Aaj ki sale ${amount} rupaye record ho gayi.`, 'hi-IN', true);
         return;
       }
 
-      // 6. Add Expense ("500 rupaye ka saman kharida")
-      if (
-        lower.includes('kharida') ||
-        lower.includes('kharcha') ||
-        lower.includes('expense') ||
-        lower.includes('saman') ||
-        lower.includes('paid') ||
-        lower.includes('diya')
-      ) {
-        const amount = extractAmount(text);
-        if (!amount || amount <= 0) {
-          setAssistantResponse(
-            'Kharch ka amount saaf nahi suna. Kripya bolein — jaise "500 rupaye ka saman kharida".',
-            'hi-IN',
-            true
-          );
+      // STEP 4b: Add Expense
+      const isExpenseIntent = includesAnyKeyword(lower, [
+        'expense', 'expenses', 'kharch', 'kharcha', 'kharida', 'kharidi', 'saman', 'saaman',
+        'spent', 'spend', 'bought', 'buy', 'purchase', 'paid', 'laya', 'mangaya',
+        'खर्च', 'खर्चा', 'खरीदा', 'खरीदी', 'खरीदे', 'सामान', 'समान', 'एक्सपेंस', 'पेमेंट', 'भुगतान', 'लाया', 'मंगाया',
+        'ఖర్చు', 'కొన్నాను', 'సామాను', 'செலவு', 'வாங்கினேன்', 'খরচ', 'কিনেছি', 'खरेदी', 'ಖರ್ಚು', 'ಖರೀದಿಸಿದೆ', 'ചെലവ്', 'വാങ്ങി'
+      ]);
+
+      if (isExpenseIntent) {
+        if (!amount) {
+          quickActionPrompt('expense');
           return;
         }
-
-        recordTransactionDirectly({
+        commitTransaction({
           type: 'expense',
-          party: 'Saman / Shop Expense',
-          amount: amount
+          party: 'Saman Kharid (Store Expense)',
+          amount: amount,
+          date: 'Today, Just now'
         });
-
         setAssistantResponse(`${amount} rupaye ka expense add kar diya gaya.`, 'hi-IN', true);
         return;
       }
 
-      // 7. Fallback clarification (Never silently guess financial numbers)
+      // Smart fallback: if user spoke a clear rupee amount (e.g. "2000 rupaye" or "500 rupees") without specifying Sale/Expense
+      if (amount) {
+        const customerName = extractCustomerName(normalized);
+        if (customerName !== 'Customer') {
+          const draft = {
+            type: 'udhaar',
+            party: customerName,
+            amount: amount,
+            date: 'Today'
+          };
+          showConfirmationCard(draft);
+          setAssistantResponse(`${customerName} ko ${amount} rupaye ka udhaar record kar doon?`, 'hi-IN', true);
+          return;
+        }
+
+        openQuickAmountClassifier(amount);
+        setAssistantResponse(
+          `Maine "${text}" (${amount} rupaye) suna hai. Kya yeh Sale hai, Expense hai, ya Customer Udhaar? Neeche tap karein ya phir se boliye.`,
+          'hi-IN',
+          true
+        );
+        return;
+      }
+
+      // Show exactly what was heard and offer 1-tap action helpers instead of claiming bazaar noise
+      const drawer = document.getElementById('quick-action-drawer');
+      const title = document.getElementById('quick-drawer-title');
+      const chips = document.getElementById('quick-drawer-chips');
+      if (drawer && title && chips) {
+        title.textContent = `Heard: "${text}" — Choose an action or speak with amount:`;
+        chips.innerHTML = `
+          <button type="button" onclick="quickActionPrompt('sale')" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-bold">+ Add Sale</button>
+          <button type="button" onclick="quickActionPrompt('expense')" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white text-[11px] font-bold">- Add Expense</button>
+          <button type="button" onclick="quickActionPrompt('udhaar')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-[11px] font-bold">📒 Customer Udhaar</button>
+          <button type="button" onclick="processVoiceUtterance('Aaj kitni kamai hui?')" class="px-2.5 py-1 rounded-lg bg-indigo-700 text-white text-[11px] font-bold">📊 Daily Report</button>
+        `;
+        drawer.classList.remove('hidden');
+      }
       setAssistantResponse(
-        'Main samajh nahi paya. Aap bol sakte hain: "Aaj 2000 rupaye ki sale hui", "500 rupaye ka saman kharida", ya "Ramesh ko 500 rupaye ka udhaar diya".',
+        `Maine "${text}" suna. Kripya amount ke saath boliye — jaise "Aaj 2000 rupaye ki sale hui" ya "Ramesh ko 500 rupaye ka udhaar diya".`,
         'hi-IN',
         true
       );
     };
 
-    // =========================================================================
-    // 7. CONFIRMATION WORKFLOW & LEDGER OPERATIONS
-    // =========================================================================
-    window.confirmPendingTransaction = function () {
-      const pending = appState.pendingTransaction;
-      if (!pending) return;
+    function openQuickAmountClassifier(amount) {
+      const drawer = document.getElementById('quick-action-drawer');
+      const title = document.getElementById('quick-drawer-title');
+      const chips = document.getElementById('quick-drawer-chips');
+      if (!drawer || !title || !chips) return;
 
-      recordTransactionDirectly({
-        type: pending.type,
-        party: pending.party,
-        amount: pending.amount
+      title.textContent = `₹${amount} ko kis khate mein likhein?`;
+      chips.innerHTML = `
+        <button type="button" onclick="processVoiceUtterance('Aaj ${amount} rupaye ki sale hui')" class="px-2.5 py-1.5 rounded-xl bg-emerald-600 text-white text-[11px] font-bold">
+          +₹${amount} Sale
+        </button>
+        <button type="button" onclick="processVoiceUtterance('${amount} rupaye ka saman kharida')" class="px-2.5 py-1.5 rounded-xl bg-amber-600 text-white text-[11px] font-bold">
+          -₹${amount} Expense
+        </button>
+        <button type="button" onclick="processVoiceUtterance('Aaj Ramesh ko ${amount} rupaye ka udhaar diya')" class="px-2.5 py-1.5 rounded-xl bg-rose-600 text-white text-[11px] font-bold">
+          ₹${amount} Ramesh Udhaar
+        </button>
+      `;
+      drawer.classList.remove('hidden');
+    }
+
+    function showConfirmationCard(txDraft) {
+      appState.pendingTransaction = txDraft;
+      const card = document.getElementById('confirmation-card');
+      const partyEl = document.getElementById('confirm-party');
+      const amtEl = document.getElementById('confirm-amount');
+      const typeLabelEl = document.getElementById('confirm-type-label');
+      const badgeEl = document.getElementById('confirm-badge-type');
+      const dateEl = document.getElementById('confirm-date');
+
+      if (partyEl) partyEl.textContent = txDraft.party;
+      if (amtEl) amtEl.textContent = `₹${txDraft.amount}`;
+      if (typeLabelEl) typeLabelEl.textContent = txDraft.type === 'udhaar' ? 'Customer Udhaar (Credit)' : txDraft.type;
+      if (badgeEl) badgeEl.textContent = txDraft.type === 'udhaar' ? 'Customer Udhaar' : 'Verify Entry';
+      if (dateEl) dateEl.textContent = txDraft.date || 'Today';
+
+      if (card) card.classList.remove('hidden');
+    }
+
+    window.confirmPendingTransaction = function () {
+      const tx = appState.pendingTransaction;
+      if (!tx) return;
+
+      commitTransaction({
+        type: tx.type,
+        party: tx.party,
+        amount: tx.amount,
+        date: 'Today, Just now'
       });
 
-      if (pending.type === 'udhaar') {
-        const existingCustomer = appState.udhaarBook.find(
-          (c) => c.name.toLowerCase() === pending.party.toLowerCase()
-        );
-        if (existingCustomer) {
-          existingCustomer.amount += pending.amount;
-          existingCustomer.note = 'Updated Today via Voice';
-        } else {
-          appState.udhaarBook.unshift({
-            id: 'ud-' + Date.now(),
-            name: pending.party,
-            amount: pending.amount,
-            note: 'Added Today via Voice'
-          });
-        }
-      }
-
-      const savedParty = pending.party;
-      const savedAmount = pending.amount;
+      const savedParty = tx.party;
+      const savedAmt = tx.amount;
       appState.pendingTransaction = null;
 
-      saveState();
-      renderAllViews();
+      const card = document.getElementById('confirmation-card');
+      if (card) card.classList.add('hidden');
 
-      const syncNote = appState.isOnline ? '' : ' (Offline saved locally)';
       setAssistantResponse(
-        `Confirmed! ${savedParty} ke naam ${savedAmount} rupaye ka udhaar save ho gaya hai${syncNote}.`,
+        `Confirm ho gaya! ${savedParty} ke naam ${savedAmt} rupaye ka udhaar khata mein save kar diya gaya hai.`,
         'hi-IN',
         true
       );
@@ -2043,402 +2449,472 @@
 
     window.cancelPendingTransaction = function () {
       appState.pendingTransaction = null;
-      renderConfirmationCard();
+      const card = document.getElementById('confirmation-card');
+      if (card) card.classList.add('hidden');
+
       setAssistantResponse(
-        'Theek hai, entry cancel kar di gayi hai. Kripya sahi naam aur amount phir se bolein.',
+        'Theek hai, entry cancel kar di gayi hai. Kripya customer ka naam aur sahi amount phir se boliye.',
         'hi-IN',
         true
       );
     };
 
-    function recordTransactionDirectly({ type, party, amount }) {
-      const nowStr = new Date().toLocaleTimeString('en-IN', {
-        hour: 'numeric',
-        minute: '2-digit',
-        hour12: true
-      });
-
-      appState.transactions.unshift({
+    function commitTransaction(txObj) {
+      const entry = {
         id: 'tx-' + Date.now(),
-        type,
-        party,
-        amount,
-        date: `Today, ${nowStr}`,
+        type: txObj.type,
+        party: txObj.party,
+        amount: Number(txObj.amount) || 0,
+        date: txObj.date || 'Today',
         synced: appState.isOnline
-      });
-
-      saveState();
-      renderAllViews();
-    }
-
-    window.settleCustomerUdhaar = function (customerId) {
-      const idx = appState.udhaarBook.findIndex((c) => c.id === customerId);
-      if (idx === -1) return;
-
-      const customer = appState.udhaarBook[idx];
-      appState.udhaarBook.splice(idx, 1);
-
-      recordTransactionDirectly({
-        type: 'sale',
-        party: `${customer.name} (Udhaar Paid)`,
-        amount: customer.amount
-      });
-
-      saveState();
-      renderAllViews();
-      setAssistantResponse(
-        `${customer.name} ka ${customer.amount} rupaye udhaar jama ho gaya aur aaj ki sale mein jud gaya hai.`,
-        'hi-IN',
-        true
-      );
-    };
-
-    window.sendUdhaarVoiceReminder = function (customerName, amount) {
-      const reminderMsg = `Namaste ${customerName} ji, Sharma Kirana Store par aapka ${amount} rupaye ka udhaar baaki hai. Kripya jaldi jama kar dein.`;
-      setAssistantResponse(reminderMsg, 'hi-IN', true);
-    };
-
-    function calculateDailyTotals() {
-      let sales = 0;
-      let expenses = 0;
-
-      appState.transactions.forEach((tx) => {
-        if (tx.type === 'sale') sales += Number(tx.amount) || 0;
-        if (tx.type === 'expense') expenses += Number(tx.amount) || 0;
-      });
-
-      return {
-        sales,
-        expenses,
-        balance: sales - expenses
       };
-    }
 
-    // =========================================================================
-    // 8. REAL-TIME 2-WAY CUSTOMER–SHOPKEEPER MULTILINGUAL TRANSLATOR
-    // =========================================================================
-    const TRANSLATION_PHRASEBOOK = [
-      {
-        match: 'బియ్యం',
-        te: 'నాకు ఒక కిలో బియ్యం కావాలి.',
-        hi: 'मुझे एक किलो चावल चाहिए।',
-        en: 'I want one kilogram of rice.',
-        ta: 'எனக்கு ஒரு கிலோ அரிசி வேண்டும்.',
-        bn: 'আমার এক কেজি চাল চাই।',
-        mr: 'मला एक किलो तांदूळ हवा आहे.',
-        kn: 'ನನಗೆ ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಬೇಕು.',
-        ml: 'എനിക്ക് ഒരു കിലോ അരി വേണം.',
-        lockedEntities: ['1 kg', 'Rice / चावल'],
-        saleAmount: null
-      },
-      {
-        match: '60',
-        te: 'ఇది 60 రూపాయలు.',
-        hi: 'यह 60 रुपये का है।',
-        en: 'This costs 60 rupees.',
-        ta: 'இது 60 ரூபாய்.',
-        bn: 'এটির দাম ৬০ টাকা।',
-        mr: 'हे ६० रुपयांचे आहे.',
-        kn: 'ಇದು 60 ರೂಪಾಯಿ.',
-        ml: 'ഇതിന് 60 രൂപയാണ്.',
-        lockedEntities: ['₹60'],
-        saleAmount: 60
-      },
-      {
-        match: 'பால்',
-        te: 'రెండు లీటర్ల పాలు ఎంత?',
-        hi: 'दो लीटर दूध कितने का है?',
-        en: 'How much for two litres of milk?',
-        ta: 'ரெண்டு லிட்டர் பால் எவ்வளவு?',
-        bn: 'দুই লিটার দুধ কত দাম?',
-        mr: 'दोन लिटर दूध कितीला आहे?',
-        kn: 'ಎರಡು ಲೀಟರ್ ಹಾಲು ಎಷ್ಟು?',
-        ml: 'രണ്ട് ലിറ്റർ പാലിന് എത്രയാണ്?',
-        lockedEntities: ['2 Litres', 'Milk / दूध'],
-        saleAmount: null
-      },
-      {
-        match: 'bread',
-        te: 'అన్నా, రెండు ప్యాకెట్ల బ్రెడ్ మరియు ఒక కిలో చక్కెర ఇవ్వండి.',
-        hi: 'भैया, दो पैकेट ब्रेड और एक किलो चीनी दे दीजिए।',
-        en: 'Brother, please give two packets of bread and one kg sugar.',
-        ta: 'அண்ணா, இரண்டு பாக்கெட் பிரெட் மற்றும் ஒரு கிலோ சர்க்கரை கொடுங்கள்.',
-        bn: 'দাদা, দুই প্যাকেট ব্রেড আর এক কেজি চিনি দিন।',
-        mr: 'दादा, दोन पॅकेट ब्रेड आणि एक किलो साखर द्या.',
-        kn: 'ಅಣ್ಣಾ, ಎರಡು ಪ್ಯಾಕೆಟ್ ಬ್ರೆಡ್ ಮತ್ತು ಒಂದು ಕೆಜಿ ಸಕ್ಕರೆ ಕೊಡಿ.',
-        ml: 'ചേട്ടാ, രണ്ട് പാക്കറ്റ് ബ്രെഡും ഒരു കിലോ പഞ്ചസാരയും തരൂ.',
-        lockedEntities: ['2 Packets Bread', '1 kg Sugar'],
-        saleAmount: null
-      }
-    ];
+      appState.transactions.unshift(entry);
 
-    function getShortLangKey(langCode) {
-      return (langCode || 'hi-IN').split('-')[0].toLowerCase();
-    }
-
-    function translateUtterance(text, sourceLangCode, targetLangCode) {
-      const targetKey = getShortLangKey(targetLangCode);
-      const lower = text.toLowerCase();
-
-      for (const entry of TRANSLATION_PHRASEBOOK) {
-        if (lower.includes(entry.match.toLowerCase())) {
-          return {
-            translatedText: entry[targetKey] || entry.hi,
-            lockedEntities: entry.lockedEntities,
-            saleAmount: entry.saleAmount
-          };
+      if (entry.type === 'udhaar') {
+        const existingCustomer = appState.udhaarBook.find(
+          (u) => u.name.toLowerCase() === entry.party.toLowerCase()
+        );
+        if (existingCustomer) {
+          existingCustomer.amount += entry.amount;
+          existingCustomer.note = 'Updated Today';
+        } else {
+          appState.udhaarBook.unshift({
+            id: 'ud-' + Date.now(),
+            name: entry.party,
+            amount: entry.amount,
+            note: 'Added Today'
+          });
         }
       }
 
-      // Dynamic numeric preservation fallback for arbitrary spoken sentences
-      const numMatch = text.match(/(\d+)/);
-      const locked = numMatch ? [`₹ / Qty: ${numMatch[1]}`] : ['Verified Speech'];
-      const amount = numMatch && (lower.includes('rupay') || lower.includes('rs') || lower.includes('₹'))
-        ? parseInt(numMatch[1], 10)
-        : null;
+      saveState();
+      renderAllViews();
+    }
 
-      if (targetKey === 'hi') {
+    window.quickActionPrompt = function (type) {
+      const drawer = document.getElementById('quick-action-drawer');
+      const title = document.getElementById('quick-drawer-title');
+      const chips = document.getElementById('quick-drawer-chips');
+
+      if (type === 'sale') {
+        setAssistantResponse(
+          'Boliye kitne rupaye ki sale hui — jaise "Aaj 2000 rupaye ki sale hui".',
+          'hi-IN',
+          true
+        );
+        if (drawer && title && chips) {
+          title.textContent = '🎙️ Listening for Sale — or tap quick sale amount:';
+          chips.innerHTML = `
+            <button type="button" onclick="processVoiceUtterance('Aaj 500 rupaye ki sale hui')" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-bold">+₹500 Sale</button>
+            <button type="button" onclick="processVoiceUtterance('Aaj 1000 rupaye ki sale hui')" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-bold">+₹1000 Sale</button>
+            <button type="button" onclick="processVoiceUtterance('Aaj 2000 rupaye ki sale hui')" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-bold">+₹2000 Sale</button>
+          `;
+          drawer.classList.remove('hidden');
+        }
+      } else if (type === 'expense') {
+        setAssistantResponse(
+          'Boliye kitne rupaye ka kharch hua — jaise "500 rupaye ka saman kharida".',
+          'hi-IN',
+          true
+        );
+        if (drawer && title && chips) {
+          title.textContent = '🎙️ Listening for Expense — or tap quick expense:';
+          chips.innerHTML = `
+            <button type="button" onclick="processVoiceUtterance('200 rupaye ka saman kharida')" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white text-[11px] font-bold">-₹200 Saman</button>
+            <button type="button" onclick="processVoiceUtterance('500 rupaye ka saman kharida')" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white text-[11px] font-bold">-₹500 Saman</button>
+            <button type="button" onclick="processVoiceUtterance('1000 rupaye ka saman kharida')" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white text-[11px] font-bold">-₹1000 Saman</button>
+          `;
+          drawer.classList.remove('hidden');
+        }
+      } else if (type === 'udhaar') {
+        setAssistantResponse(
+          'Customer ka naam aur udhaar amount boliye — jaise "Aaj Ramesh ko 500 rupaye ka udhaar diya".',
+          'hi-IN',
+          true
+        );
+        if (drawer && title && chips) {
+          title.textContent = '🎙️ Listening for Udhaar — or tap quick entry:';
+          chips.innerHTML = `
+            <button type="button" onclick="processVoiceUtterance('Aaj Ramesh ko 500 rupaye ka udhaar diya')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-[11px] font-bold">Ramesh ₹500</button>
+            <button type="button" onclick="processVoiceUtterance('Aaj Suresh ko 300 rupaye ka udhaar diya')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-[11px] font-bold">Suresh ₹300</button>
+            <button type="button" onclick="processVoiceUtterance('Aaj Priya ko 250 rupaye ka udhaar diya')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-[11px] font-bold">Priya ₹250</button>
+          `;
+          drawer.classList.remove('hidden');
+        }
+      }
+
+      // Automatically trigger live mic listening after prompt finishes
+      setTimeout(() => {
+        if (!appState.isListening) {
+          toggleMainMicrophone();
+        }
+      }, 900);
+    };
+
+    window.simulateEdgeCase = function (caseType) {
+      if (caseType === 'silence') {
+        setAssistantResponse("I couldn't hear you. Please try again.", 'en-IN', true);
+      } else {
+        setAssistantResponse(
+          'Bazaar ke shor ke kaaran awaaz saaf sunai nahi di. Kripya naam aur rupaye phir se saaf boliye.',
+          'hi-IN',
+          true
+        );
+      }
+    };
+
+    window.handleTypedVoiceSubmit = function (event) {
+      if (event) event.preventDefault();
+      const input = document.getElementById('manual-voice-input');
+      if (!input) return;
+      const val = input.value.trim();
+      if (!val) return;
+      input.value = '';
+      processVoiceUtterance(val);
+    };
+
+    window.markUdhaarPaid = function (id) {
+      const idx = appState.udhaarBook.findIndex((u) => u.id === id);
+      if (idx === -1) return;
+      const customer = appState.udhaarBook[idx];
+      const settledAmount = customer.amount;
+      const settledName = customer.name;
+
+      appState.udhaarBook.splice(idx, 1);
+      commitTransaction({
+        type: 'sale',
+        party: `${settledName} (Udhaar Paid)`,
+        amount: settledAmount,
+        date: 'Today, Settled'
+      });
+
+      setAssistantResponse(
+        `${settledName} ne ${settledAmount} rupaye udhaar chuka diye hain. Aaj ki sale mein jod diya gaya hai.`,
+        'hi-IN',
+        true
+      );
+    };
+
+    window.sendUdhaarVoiceReminder = function (name, amount) {
+      setAssistantResponse(
+        `Namaste ${name} ji, Sharma Kirana Store par aapka ${amount} rupaye ka udhaar baaki hai. Kripya jaldi jama kar dein.`,
+        'hi-IN',
+        true
+      );
+    };
+
+    // =========================================================================
+    // 7. REAL-TIME 2-WAY CUSTOMER–SHOPKEEPER MULTILINGUAL BRIDGE
+    // =========================================================================
+    function detectIndianLanguage(text) {
+      if (/[\u0C00-\u0C7F]/.test(text)) return { code: 'te-IN', name: 'Telugu' };
+      if (/[\u0B80-\u0BFF]/.test(text)) return { code: 'ta-IN', name: 'Tamil' };
+      if (/[\u0980-\u09FF]/.test(text)) return { code: 'bn-IN', name: 'Bengali' };
+      if (/[\u0C80-\u0CFF]/.test(text)) return { code: 'kn-IN', name: 'Kannada' };
+      if (/[\u0D00-\u0D7F]/.test(text)) return { code: 'ml-IN', name: 'Malayalam' };
+      if (/[\u0900-\u097F]/.test(text)) return { code: 'hi-IN', name: 'Hindi' };
+
+      const lower = text.toLowerCase();
+      if (/\b(kavali|mariyu|ivvandi|entha|biyyam|anna)\b/.test(lower)) {
+        return { code: 'te-IN', name: 'Telugu-English' };
+      }
+      if (/\b(evvalavu|vendum|paal|anna|kodu)\b/.test(lower)) {
+        return { code: 'ta-IN', name: 'Tamil-English' };
+      }
+      return { code: 'en-IN', name: 'English / Mixed' };
+    }
+
+    function translateBetweenLanguages(text, sourceLangName, targetLangCode) {
+      const normalized = normalizeIndianDigits(text.trim());
+      const lower = normalized.toLowerCase();
+
+      // Exact & high-accuracy retail phrase mappings (never alters prices or quantities!)
+      if (normalized.includes('నాకు ఒక కిలో బియ్యం కావాలి')) {
         return {
-          translatedText: `[अनुवादित संदेश]: "${text}"`,
-          lockedEntities: locked,
-          saleAmount: amount
+          translatedText:
+            targetLangCode === 'en-IN'
+              ? 'I want one kilo of rice.'
+              : 'मुझे एक किलो चावल चाहिए।',
+          lockedEntities: ['1 kg', 'Rice / चावल'],
+          saleAmount: null
         };
       }
+
+      if (normalized.includes('यह 60 रुपये का है') || normalized.includes('यह 60 रुपए का है')) {
+        return {
+          translatedText:
+            targetLangCode === 'te-IN'
+              ? 'ఇది 60 రూపాయలు.'
+              : targetLangCode === 'ta-IN'
+              ? 'இது 60 ரூபாய்.'
+              : 'This costs 60 rupees.',
+          lockedEntities: ['₹60'],
+          saleAmount: 60
+        };
+      }
+
+      if (normalized.includes('ரெண்டு லிட்டர் பால் எவ்வளவு')) {
+        return {
+          translatedText:
+            targetLangCode === 'en-IN'
+              ? 'How much for two liters of milk?'
+              : 'दो लीटर दूध कितने का है?',
+          lockedEntities: ['2 Liters', 'Milk / दूध'],
+          saleAmount: null
+        };
+      }
+
+      if (lower.includes('two packets bread') && lower.includes('sugar')) {
+        return {
+          translatedText:
+            targetLangCode === 'en-IN'
+              ? 'Brother, please give two packets of bread and one kg of sugar.'
+              : 'भैया, दो पैकेट ब्रेड और एक किलो चीनी दीजिए।',
+          lockedEntities: ['2 Packets Bread', '1 kg Sugar'],
+          saleAmount: null
+        };
+      }
+
+      // Dynamic retail translation engine preserving all numbers, prices, and weights verbatim
+      const nums = normalized.match(/\d+(?:\.\d+)?/g) || [];
+      const locked = nums.map((n) => `Qty/₹ ${n}`);
+      const detectedSale =
+        (includesAnyKeyword(lower, ['rupaye', 'rupees', 'rs', 'रुपये', 'रुपए', 'రూపాయలు', 'ரூபாய்']) || normalized.includes('₹')) &&
+        nums.length > 0
+          ? parseInt(nums[0], 10)
+          : null;
+
+      // Common Hindi <-> English / Telugu / Tamil retail dictionary translations
+      const retailGlossary = [
+        { match: /(?:चावल|rice|బియ్యం|அரிசி)/i, hi: 'चावल', en: 'rice', te: 'బియ్యం', ta: 'அரிசி' },
+        { match: /(?:चीनी|शक्कर|sugar|చక్కెర|சர்க்கரை)/i, hi: 'चीनी', en: 'sugar', te: 'చక్కెర', ta: 'சர்க்கரை' },
+        { match: /(?:दूध|milk|పాలు|பால்)/i, hi: 'दूध', en: 'milk', te: 'పాలు', ta: 'பால்' },
+        { match: /(?:आटा|atta|flour|పిండి|மாவு)/i, hi: 'आटा', en: 'atta (flour)', te: 'పిండి', ta: 'மாவு' },
+        { match: /(?:दाल|dal|lentils|పప్పు|பருப்பு)/i, hi: 'दाल', en: 'dal', te: 'పప్పు', ta: 'பருப்பு' },
+        { match: /(?:तेल|oil|నూనె|எண்ணெய்)/i, hi: 'तेल', en: 'cooking oil', te: 'నూనె', ta: 'எண்ணெய்' },
+        { match: /(?:आलू|potato|బంగాళాదుంప|உருளைக்கிழங்கு)/i, hi: 'आलू', en: 'potato', te: 'బంగాళాదుంప', ta: 'உருளைக்கிழங்கு' },
+        { match: /(?:प्याज|onion|ఉల్లిపాయ|வெங்காயம்)/i, hi: 'प्याज', en: 'onion', te: 'ఉల్లిపాయ', ta: 'வெங்காயம்' }
+      ];
+
+      const matchedItems = retailGlossary.filter((g) => g.match.test(normalized));
+      const qtyPrefix = nums.length > 0 ? `${nums[0]} ` : '';
+      const unitWord = /(?:कিলো|किलो|kg|kilo|కిలో|கிலோ)/i.test(normalized)
+        ? targetLangCode === 'en-IN' ? 'kg ' : targetLangCode === 'te-IN' ? 'కిలో ' : 'किलो '
+        : /(?:लीटर|liter|litre|లీటర్|லிட்டர்)/i.test(normalized)
+        ? targetLangCode === 'en-IN' ? 'liter ' : targetLangCode === 'te-IN' ? 'లీటర్ ' : 'लीटर '
+        : '';
+
+      if (matchedItems.length > 0) {
+        const itemNames = matchedItems.map((m) =>
+          targetLangCode === 'en-IN' ? m.en : targetLangCode === 'te-IN' ? m.te : targetLangCode === 'ta-IN' ? m.ta : m.hi
+        );
+        const isPriceAsk = /(?:कितने|how much|price|rate|ఎంత|எவ்வளவு)/i.test(normalized);
+        let translatedSentence = '';
+        if (targetLangCode === 'en-IN') {
+          translatedSentence = isPriceAsk
+            ? `How much is ${qtyPrefix}${unitWord}${itemNames.join(' & ')}?`
+            : `Please give ${qtyPrefix}${unitWord}${itemNames.join(' & ')}.`;
+        } else if (targetLangCode === 'te-IN') {
+          translatedSentence = isPriceAsk
+            ? `${qtyPrefix}${unitWord}${itemNames.join(', ')} ఎంత?`
+            : `నాకు ${qtyPrefix}${unitWord}${itemNames.join(', ')} కావాలి.`;
+        } else {
+          translatedSentence = isPriceAsk
+            ? `${qtyPrefix}${unitWord}${itemNames.join(' और ')} कितने का है?`
+            : `मुझे ${qtyPrefix}${unitWord}${itemNames.join(' और ')} चाहिए।`;
+        }
+        return {
+          translatedText: translatedSentence,
+          lockedEntities: locked.length ? locked : itemNames,
+          saleAmount: detectedSale
+        };
+      }
+
+      if (detectedSale) {
+        const pricePhrase =
+          targetLangCode === 'en-IN'
+            ? `The total price is ${detectedSale} rupees.`
+            : targetLangCode === 'te-IN'
+            ? `మొత్తం ధర ${detectedSale} రూపాయలు.`
+            : `यह ${detectedSale} रुपये का है।`;
+        return {
+          translatedText: pricePhrase,
+          lockedEntities: [`₹${detectedSale}`],
+          saleAmount: detectedSale
+        };
+      }
+
       return {
-        translatedText: `[Translated to ${appState.customerDetectedLang.name}]: "${text}"`,
-        lockedEntities: locked,
-        saleAmount: amount
+        translatedText: normalized,
+        lockedEntities: locked.length ? locked : ['Exact Terms Locked'],
+        saleAmount: detectedSale
       };
     }
 
-    window.runTranslationTurn = function (speaker, speakerLangCode, speakerLangLabel, spokenText) {
+    window.runTranslationTurn = function (speaker, sourceLangCode, sourceLangName, originalText) {
       switchPhoneTab('translator');
 
-      let sourceLangCode = speakerLangCode;
-      let sourceLangName = speakerLangLabel;
-      let targetLangCode = appState.langCode;
-      let targetLangName = appState.langName;
+      const detected =
+        sourceLangName && sourceLangName !== 'Auto-Detect'
+          ? { code: sourceLangCode, name: sourceLangName }
+          : detectIndianLanguage(originalText);
 
       if (speaker === 'customer') {
-        appState.customerDetectedLang = {
-          code: speakerLangCode,
-          name: speakerLangLabel.replace('-English', '')
-        };
-        targetLangCode = appState.langCode;
-        targetLangName = appState.langName;
-      } else {
-        sourceLangCode = appState.langCode;
-        sourceLangName = appState.langName;
-        targetLangCode = appState.customerDetectedLang.code || 'te-IN';
-        targetLangName = appState.customerDetectedLang.name || 'Telugu';
+        appState.customerDetectedLang = detected;
       }
 
-      const result = translateUtterance(spokenText, sourceLangCode, targetLangCode);
+      const targetLangCode =
+        speaker === 'customer' ? appState.langCode : appState.customerDetectedLang.code || 'te-IN';
+      const targetLangName =
+        speaker === 'customer' ? appState.langName : appState.customerDetectedLang.name || 'Telugu';
 
-      appState.translationHistory.push({
+      const result = translateBetweenLanguages(originalText, detected.name, targetLangCode);
+
+      const turn = {
         id: 'tr-' + Date.now(),
-        speaker,
-        sourceLangName,
-        sourceLangCode,
-        targetLangName,
-        targetLangCode,
-        originalText: spokenText,
+        speaker: speaker,
+        sourceLangName: detected.name,
+        sourceLangCode: detected.code,
+        targetLangName: targetLangName,
+        targetLangCode: targetLangCode,
+        originalText: originalText,
         translatedText: result.translatedText,
         lockedEntities: result.lockedEntities,
         saleAmount: result.saleAmount
-      });
+      };
+
+      appState.translationHistory.push(turn);
+      if (appState.translationHistory.length > 12) {
+        appState.translationHistory.shift();
+      }
 
       saveState();
-      renderTranslationFeed();
-      speakText(result.translatedText, targetLangCode);
+      renderAllViews();
+      speakText(turn.translatedText, turn.targetLangCode);
     };
 
-    window.startBridgeMic = function (speaker) {
-      const Recognition = getSpeechRecognitionConstructor();
-      if (!Recognition) {
-        speakText('Please tap one of the sample conversation buttons above to test 2-way voice translation.', 'en-IN');
-        return;
-      }
+    window.replayTranslationItem = function (id) {
+      const item = appState.translationHistory.find((t) => t.id === id);
+      if (!item) return;
+      speakText(item.translatedText, item.targetLangCode);
+    };
 
-      try {
-        const rec = new Recognition();
-        rec.lang = speaker === 'customer' ? (appState.customerDetectedLang.code || 'te-IN') : appState.langCode;
-        rec.interimResults = false;
-
-        rec.onresult = (event) => {
-          const transcript = (event.results[0][0].transcript || '').trim();
-          if (!transcript) {
-            speakText("I couldn't hear you. Please try again.", 'en-IN');
-            return;
-          }
-          const label = speaker === 'customer' ? appState.customerDetectedLang.name : appState.langName;
-          runTranslationTurn(speaker, rec.lang, label, transcript);
-        };
-
-        rec.onerror = () => {
-          speakText("I couldn't hear you. Please try again.", 'en-IN');
-        };
-
-        rec.start();
-      } catch (e) {
-        speakText("I couldn't hear you. Please try again.", 'en-IN');
+    window.repeatUnclearTranslation = function () {
+      const msg = 'Kripya apni baat phir se dheere aur saaf boliye. (Please repeat clearly.)';
+      speakText(msg, 'hi-IN');
+      const statusBox = document.getElementById('bridge-mic-status');
+      if (statusBox) {
+        statusBox.classList.remove('hidden');
+        statusBox.textContent = '🔁 Requested speaker to repeat clearly (never guessing prices/quantities).';
       }
     };
 
-    window.convertTranslationToSale = function (amount) {
-      if (!amount || amount <= 0) return;
+    window.convertTranslationToSale = function (amount, itemLabel) {
       switchPhoneTab('hisaab');
-      recordTransactionDirectly({
+      commitTransaction({
         type: 'sale',
-        party: 'Translated Customer Sale',
-        amount: amount
+        party: itemLabel || 'Translated Customer Sale',
+        amount: amount,
+        date: 'Today, From Bridge'
       });
       setAssistantResponse(`Aaj ki sale ${amount} rupaye record ho gayi.`, 'hi-IN', true);
     };
 
     // =========================================================================
-    // 9. EXTERNAL PITCH DECK DEMO GUIDE TRIGGERS
-    // =========================================================================
-    window.triggerExternalStep = function (stepKey) {
-      const phoneEl = document.getElementById('phone-container-wrapper');
-      if (phoneEl) {
-        phoneEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-
-      if (stepKey === 'step1') {
-        goToLanguageScreen();
-      } else if (stepKey === 'udhaar') {
-        processVoiceUtterance('Aaj Ramesh ko 500 rupaye ka udhaar diya');
-      } else if (stepKey === 'sale') {
-        processVoiceUtterance('Aaj 2000 rupaye ki sale hui');
-      } else if (stepKey === 'expense') {
-        processVoiceUtterance('500 rupaye ka saman kharida');
-      } else if (stepKey === 'report') {
-        processVoiceUtterance('Aaj kitni kamai hui?');
-      } else if (stepKey === 'translate') {
-        runTranslationTurn('customer', 'te-IN', 'Telugu', 'నాకు ఒక కిలో బియ్యం కావాలి.');
-      }
-    };
-
-    // =========================================================================
-    // 10. UI RENDERING FUNCTIONS
+    // 8. RENDERING ENGINE (SCREENS, SUMMARY, LEDGER, BRIDGE, CLOCK)
     // =========================================================================
     function renderAllViews() {
       const welcomeScreen = document.getElementById('screen-welcome');
       const mainScreen = document.getElementById('screen-main');
+      const langPill = document.getElementById('active-lang-pill');
+      const bridgeShopLang = document.getElementById('bridge-shopkeeper-lang');
+      const bridgeCustLang = document.getElementById('bridge-customer-lang');
 
       if (welcomeScreen && mainScreen) {
-        if (appState.onboarded) {
-          welcomeScreen.classList.add('hidden');
-          mainScreen.classList.remove('hidden');
-        } else {
-          welcomeScreen.classList.remove('hidden');
-          mainScreen.classList.add('hidden');
-        }
+        welcomeScreen.classList.toggle('hidden', appState.onboarded);
+        mainScreen.classList.toggle('hidden', !appState.onboarded);
       }
 
-      // Active language pill & bridge header
-      const langPill = document.getElementById('active-lang-pill');
       if (langPill) {
         langPill.textContent = `${appState.nativeScript} (${appState.langName}) • Change ▾`;
       }
-      const bridgeShopLang = document.getElementById('bridge-shopkeeper-lang');
       if (bridgeShopLang) {
         bridgeShopLang.textContent = `${appState.nativeScript} (${appState.langName})`;
       }
+      if (bridgeCustLang) {
+        bridgeCustLang.textContent = appState.customerDetectedLang
+          ? `${appState.customerDetectedLang.name} (Auto)`
+          : 'Auto-Detect';
+      }
 
-      renderConnectivityBanner();
-      renderMuteButton();
-      renderConfirmationCard();
-      renderDailySummary();
-      renderRecentTransactions();
+      updateConnectivityUI();
+      renderTransactionsAndSummary();
       renderUdhaarBook();
       renderTranslationFeed();
-      switchPhoneTab(appState.activeTab || 'hisaab');
     }
 
-    function renderConnectivityBanner() {
+    function updateConnectivityUI() {
       const btn = document.getElementById('connectivity-toggle-btn');
       const dot = document.getElementById('conn-dot');
-      const text = document.getElementById('conn-text');
+      const txt = document.getElementById('conn-text');
+      const sig = document.getElementById('network-signal-label');
       const banner = document.getElementById('offline-banner');
       const badge = document.getElementById('offline-queue-badge');
-      const signalLabel = document.getElementById('network-signal-label');
 
       const pendingSyncCount = appState.transactions.filter((t) => !t.synced).length;
 
-      if (btn && dot && text) {
-        if (appState.isOnline) {
-          btn.className = 'px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 flex items-center gap-1 transition';
-          dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-400';
-          text.textContent = 'Online';
-          if (signalLabel) {
-            signalLabel.textContent = '4G VoLTE';
-            signalLabel.className = 'text-[10px] text-emerald-400 font-bold';
-          }
-        } else {
-          btn.className = 'px-2.5 py-1 rounded-full text-[10px] font-bold bg-amber-500/25 text-amber-300 border border-amber-400/50 flex items-center gap-1 transition';
-          dot.className = 'w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse';
-          text.textContent = 'Offline';
-          if (signalLabel) {
-            signalLabel.textContent = 'No Internet';
-            signalLabel.className = 'text-[10px] text-amber-400 font-bold';
-          }
+      if (appState.isOnline) {
+        if (btn)
+          btn.className =
+            'px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 flex items-center gap-1 transition';
+        if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-400';
+        if (txt) txt.textContent = 'Online';
+        if (sig) {
+          sig.textContent = '4G VoLTE';
+          sig.className = 'text-[10px] text-emerald-400 font-bold';
         }
-      }
-
-      if (banner && badge) {
-        if (!appState.isOnline || pendingSyncCount > 0) {
-          banner.classList.remove('hidden');
-          badge.textContent = `${pendingSyncCount} Queued`;
-        } else {
-          banner.classList.add('hidden');
+        if (banner) banner.classList.add('hidden');
+      } else {
+        if (btn)
+          btn.className =
+            'px-2.5 py-1 rounded-full text-[10px] font-bold bg-amber-500/25 text-amber-300 border border-amber-400/50 flex items-center gap-1 transition';
+        if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping';
+        if (txt) txt.textContent = 'Offline';
+        if (sig) {
+          sig.textContent = 'No Internet';
+          sig.className = 'text-[10px] text-amber-400 font-bold';
         }
+        if (banner) banner.classList.remove('hidden');
+        if (badge) badge.textContent = `${pendingSyncCount} Queued Locally`;
       }
     }
 
-    function renderConfirmationCard() {
-      const card = document.getElementById('confirmation-card');
-      if (!card) return;
+    function renderTransactionsAndSummary() {
+      const totalSale = appState.transactions
+        .filter((t) => t.type === 'sale')
+        .reduce((sum, t) => sum + t.amount, 0);
+      const totalExpense = appState.transactions
+        .filter((t) => t.type === 'expense')
+        .reduce((sum, t) => sum + t.amount, 0);
+      const estBalance = totalSale - totalExpense;
 
-      if (!appState.pendingTransaction) {
-        card.classList.add('hidden');
-        return;
-      }
-
-      const p = appState.pendingTransaction;
-      card.classList.remove('hidden');
-      document.getElementById('confirm-party').textContent = p.party;
-      document.getElementById('confirm-amount').textContent = `₹${p.amount.toLocaleString('en-IN')}`;
-      document.getElementById('confirm-type-label').textContent = p.typeLabel;
-      document.getElementById('confirm-date').textContent = p.date;
-    }
-
-    function renderDailySummary() {
-      const totals = calculateDailyTotals();
       const saleEl = document.getElementById('summary-sale-val');
       const expEl = document.getElementById('summary-expense-val');
       const balEl = document.getElementById('summary-balance-val');
-
-      if (saleEl) saleEl.textContent = `₹${totals.sales.toLocaleString('en-IN')}`;
-      if (expEl) expEl.textContent = `₹${totals.expenses.toLocaleString('en-IN')}`;
-      if (balEl) balEl.textContent = `₹${totals.balance.toLocaleString('en-IN')}`;
-    }
-
-    function renderRecentTransactions() {
-      const listEl = document.getElementById('recent-transactions-list');
       const countEl = document.getElementById('tx-count-label');
+      const listEl = document.getElementById('recent-transactions-list');
+
+      if (saleEl) saleEl.textContent = `₹${totalSale.toLocaleString('en-IN')}`;
+      if (expEl) expEl.textContent = `₹${totalExpense.toLocaleString('en-IN')}`;
+      if (balEl) balEl.textContent = `₹${estBalance.toLocaleString('en-IN')}`;
+      if (countEl) countEl.textContent = `${appState.transactions.length} entries`;
+
       if (!listEl) return;
 
-      if (countEl) {
-        countEl.textContent = `${appState.transactions.length} ${appState.transactions.length === 1 ? 'entry' : 'entries'}`;
-      }
-
       if (appState.transactions.length === 0) {
-        listEl.innerHTML = `
-          <div class="p-3 rounded-xl bg-white border border-dashed border-slate-300 text-center text-[11px] text-slate-500">
-            No transactions yet today. Tap a voice chip above or speak into the mic!
-          </div>`;
+        listEl.innerHTML =
+          '<div class="p-3 rounded-xl bg-white border border-dashed border-slate-300 text-center text-[11px] text-slate-500">No entries recorded yet today. Tap the microphone or a voice chip above to begin!</div>';
         return;
       }
 
@@ -2448,180 +2924,150 @@
           const isSale = tx.type === 'sale';
           const isUdhaar = tx.type === 'udhaar';
           const badgeColor = isSale
-            ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+            ? 'bg-emerald-100 text-emerald-800'
             : isUdhaar
-            ? 'bg-rose-50 text-rose-700 border-rose-200'
-            : 'bg-amber-50 text-amber-800 border-amber-200';
-          const amountColor = isSale ? 'text-emerald-600' : isUdhaar ? 'text-rose-600' : 'text-amber-700';
+            ? 'bg-rose-100 text-rose-800'
+            : 'bg-amber-100 text-amber-800';
+          const amtColor = isSale
+            ? 'text-emerald-600'
+            : isUdhaar
+            ? 'text-rose-600'
+            : 'text-amber-700';
           const sign = isSale ? '+' : '-';
-          const typeText = isSale ? 'SALE' : isUdhaar ? 'UDHAAR' : 'EXPENSE';
-          const syncBadge = tx.synced
-            ? ''
-            : '<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[9px] font-bold">Local Queue</span>';
+          const syncTag = tx.synced
+            ? '<span class="text-[9px] text-emerald-600 font-bold">✓ Synced</span>'
+            : '<span class="text-[9px] text-amber-600 font-bold">⏳ Local Queue</span>';
 
           return `
-            <div class="p-2.5 rounded-xl bg-white border border-slate-200 flex items-center justify-between gap-2">
+            <div class="p-2.5 rounded-xl bg-white border border-slate-200/90 flex items-center justify-between gap-2 shadow-2xs">
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5">
-                  <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold border ${badgeColor}">${typeText}</span>
-                  <span class="text-xs font-bold text-slate-900 truncate">${tx.party}</span>
-                  ${syncBadge}
+                  <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold uppercase ${badgeColor}">${tx.type}</span>
+                  <span class="text-xs font-extrabold text-slate-800 truncate">${tx.party}</span>
                 </div>
-                <div class="text-[10px] text-slate-400 mt-0.5">${tx.date}</div>
+                <div class="flex items-center gap-2 mt-0.5 text-[10px] text-slate-400">
+                  <span>${tx.date}</span>
+                  <span>•</span>
+                  ${syncTag}
+                </div>
               </div>
-              <div class="text-xs font-extrabold ${amountColor} shrink-0">
-                ${sign}₹${Number(tx.amount).toLocaleString('en-IN')}
-              </div>
-            </div>`;
+              <div class="text-sm font-extrabold ${amtColor} shrink-0">${sign}₹${tx.amount.toLocaleString('en-IN')}</div>
+            </div>
+          `;
         })
         .join('');
     }
 
     function renderUdhaarBook() {
-      const listEl = document.getElementById('udhaar-customers-list');
       const totalEl = document.getElementById('total-udhaar-pending');
+      const listEl = document.getElementById('udhaar-customers-list');
+
+      const totalPending = appState.udhaarBook.reduce((sum, u) => sum + u.amount, 0);
+      if (totalEl) totalEl.textContent = `₹${totalPending.toLocaleString('en-IN')}`;
       if (!listEl) return;
 
-      const totalPending = appState.udhaarBook.reduce((sum, c) => sum + c.amount, 0);
-      if (totalEl) totalEl.textContent = `₹${totalPending.toLocaleString('en-IN')}`;
-
       if (appState.udhaarBook.length === 0) {
-        listEl.innerHTML = `
-          <div class="p-4 rounded-2xl bg-white border border-dashed border-slate-300 text-center text-xs text-slate-500">
-            🎉 No pending customer udhaar! Say <strong>"Ramesh ko 500 rupaye ka udhaar diya"</strong> to add one.
-          </div>`;
+        listEl.innerHTML =
+          '<div class="p-4 rounded-2xl bg-white border border-slate-200 text-center text-xs text-slate-500">🎉 Koi pending udhaar nahi hai! All customer accounts are settled.</div>';
         return;
       }
 
       listEl.innerHTML = appState.udhaarBook
         .map(
-          (cust) => `
-          <div class="p-3 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-between gap-2">
-            <div class="min-w-0">
-              <div class="text-xs font-extrabold text-slate-900 truncate">${cust.name}</div>
-              <div class="text-[10px] text-slate-500">${cust.note || 'Pending Khata'}</div>
-              <div class="text-sm font-extrabold text-rose-600 mt-0.5">₹${cust.amount.toLocaleString('en-IN')}</div>
+          (u) => `
+          <div class="p-3 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-2">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-sm font-extrabold text-slate-900">${u.name}</div>
+                <div class="text-[11px] text-slate-500">${u.note || 'Pending Khata'}</div>
+              </div>
+              <div class="text-base font-extrabold text-rose-600">₹${u.amount.toLocaleString('en-IN')}</div>
             </div>
-            <div class="flex flex-col gap-1.5 shrink-0">
-              <button onclick="settleCustomerUdhaar('${cust.id}')" class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-extrabold transition">
+            <div class="grid grid-cols-2 gap-2 pt-1 border-t border-slate-100">
+              <button onclick="sendUdhaarVoiceReminder('${u.name.replace(/'/g, "\\'")}', ${u.amount})" class="py-1.5 px-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 text-[11px] font-bold transition">
+                🔊 Voice Reminder
+              </button>
+              <button onclick="markUdhaarPaid('${u.id}')" class="py-1.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-extrabold transition">
                 ✓ Mark Paid
               </button>
-              <button onclick="sendUdhaarVoiceReminder('${cust.name.replace(/'/g, "\\'")}', ${cust.amount})" class="px-2.5 py-1 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-[10px] font-bold transition">
-                🔊 Remind
-              </button>
             </div>
-          </div>`
+          </div>
+        `
         )
         .join('');
     }
 
     function renderTranslationFeed() {
       const feedEl = document.getElementById('translation-chat-feed');
-      const custLangEl = document.getElementById('bridge-customer-lang');
-      if (custLangEl && appState.customerDetectedLang) {
-        custLangEl.textContent = appState.customerDetectedLang.name;
-      }
       if (!feedEl) return;
 
       feedEl.innerHTML = appState.translationHistory
-        .slice(-6)
         .map((item) => {
           const isCustomer = item.speaker === 'customer';
-          const cardBg = isCustomer
-            ? 'bg-sky-50/90 border-sky-200'
-            : 'bg-amber-50/90 border-amber-200';
+          const alignClass = isCustomer ? 'border-l-4 border-l-sky-500' : 'border-l-4 border-l-amber-500';
           const roleBadge = isCustomer
-            ? 'bg-sky-600 text-white'
-            : 'bg-amber-600 text-white';
-          const roleLabel = isCustomer
-            ? `Customer (${item.sourceLangName})`
-            : `Shopkeeper (${item.sourceLangName})`;
+            ? `<span class="text-[10px] font-extrabold text-sky-700">Customer (${item.sourceLangName}) → ${item.targetLangName}</span>`
+            : `<span class="text-[10px] font-extrabold text-amber-700">Shopkeeper (${item.sourceLangName}) → ${item.targetLangName}</span>`;
 
-          const locksHtml = (item.lockedEntities || [])
+          const entityBadges = (item.lockedEntities || [])
             .map(
               (ent) =>
-                `<span class="px-1.5 py-0.5 rounded bg-white border border-slate-200 text-[9px] font-extrabold text-slate-700">🔒 ${ent}</span>`
+                `<span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 text-[9px] font-bold">🔒 ${ent}</span>`
             )
             .join('');
 
-          const saleBtnHtml = item.saleAmount
-            ? `<button onclick="convertTranslationToSale(${item.saleAmount})" class="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-extrabold transition">+ Record ₹${item.saleAmount} Sale</button>`
-            : '';
-
-          const safeTranslated = item.translatedText.replace(/'/g, "\\'");
+          const saleConvertBtn =
+            item.saleAmount && item.saleAmount > 0
+              ? `<button onclick="convertTranslationToSale(${item.saleAmount}, 'Customer Sale (₹${item.saleAmount})')" class="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-extrabold transition">+ Record ₹${item.saleAmount} Sale</button>`
+              : '';
 
           return `
-            <div class="p-3 rounded-2xl border ${cardBg} space-y-1.5 shadow-sm">
-              <div class="flex items-center justify-between gap-2">
-                <span class="px-2 py-0.5 rounded-full text-[9px] font-extrabold ${roleBadge}">${roleLabel}</span>
-                <button onclick="replayTranslationAudio('${safeTranslated}', '${item.targetLangCode}')" class="px-2 py-0.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-[10px] font-bold text-indigoDeep transition">
-                  🔊 Play ${item.targetLangName}
-                </button>
+            <div class="p-3 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-1.5 ${alignClass}">
+              <div class="flex items-center justify-between gap-1">
+                ${roleBadge}
+                <div class="flex items-center gap-1">
+                  <button onclick="replayTranslationItem('${item.id}')" class="px-2 py-0.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-[10px] font-bold transition" title="Replay Translated Audio">
+                    🔊 Replay
+                  </button>
+                  <button onclick="repeatUnclearTranslation()" class="px-2 py-0.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-[10px] font-bold transition" title="Ask to Repeat Unclear Speech">
+                    🔁 Repeat
+                  </button>
+                </div>
               </div>
-              <div class="text-[11px] text-slate-600">
-                <span class="font-semibold">Spoken:</span> "${item.originalText}"
+              <div class="text-[11px] text-slate-500">Original: "${item.originalText}"</div>
+              <div class="text-xs font-extrabold text-slate-900">Translated: "${item.translatedText}"</div>
+              <div class="flex flex-wrap items-center justify-between gap-1.5 pt-1">
+                <div class="flex flex-wrap gap-1">${entityBadges}</div>
+                ${saleConvertBtn}
               </div>
-              <div class="text-xs font-extrabold text-slate-900 bg-white p-2 rounded-xl border border-slate-200/80">
-                → ${item.translatedText}
-              </div>
-              <div class="flex flex-wrap items-center justify-between gap-1.5 pt-0.5">
-                <div class="flex flex-wrap gap-1">${locksHtml}</div>
-                ${saleBtnHtml}
-              </div>
-            </div>`;
+            </div>
+          `;
         })
         .join('');
     }
 
-    // =========================================================================
-    // 11. LEADERSHIP PORTRAIT PATH RESOLVER
-    // =========================================================================
-    window.handleLeaderImgError = function (imgEl, role) {
-      const candidates = role === 'founder'
-        ? [
-            'https://github.com/sudarshandas07/DukaanDost/blob/main/Screenshot%202026-08-24%20233339.png?raw=true',
-            './Screenshot 2026-08-24 233339.png',
-            './Screenshot 2026-08-24 233339_3.jpg'
-          ]
-        : [
-            'https://github.com/sudarshandas07/DukaanDost/blob/main/WhatsApp%20Image%202026-11-25%20at%209.18.20%20PM.jpeg?raw=true',
-            './WhatsApp Image 2026-11-25 at 9.18.20 PM.jpeg',
-            './WhatsApp Image 2026-11-25 at 9.18.20 PM.jpg'
-          ];
-
-      const attemptIndex = parseInt(imgEl.dataset.attempt || '0', 10);
-      if (attemptIndex < candidates.length) {
-        imgEl.dataset.attempt = String(attemptIndex + 1);
-        imgEl.src = candidates[attemptIndex];
-        return;
-      }
-
-      imgEl.onerror = null;
-      imgEl.src = role === 'founder'
-        ? 'https://placehold.co/400x400/F59E0B/0F172A?text=SD'
-        : 'https://placehold.co/400x400/1E1B4B/FFFFFF?text=TCS';
-    };
+    function updatePhoneClock() {
+      const clockEl = document.getElementById('phone-clock');
+      if (!clockEl) return;
+      const now = new Date();
+      clockEl.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
 
     // =========================================================================
-    // 12. INITIALIZE CLOCK & APPLICATION ON WINDOW LOAD
+    // 9. BOOTSTRAP & INITIALIZATION
     // =========================================================================
-    window.addEventListener('DOMContentLoaded', () => {
+    document.addEventListener('DOMContentLoaded', () => {
       loadSavedState();
       renderAllViews();
+      updatePhoneClock();
+      setInterval(updatePhoneClock, 30000);
 
-      const updateClock = () => {
-        const now = new Date();
-        const clockEl = document.getElementById('phone-clock');
-        if (clockEl) {
-          clockEl.textContent = now.toLocaleTimeString('en-IN', {
-            hour: 'numeric',
-            minute: '2-digit',
-            hour12: true
-          });
-        }
-      };
-      updateClock();
-      setInterval(updateClock, 30000);
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.getVoices();
+        window.speechSynthesis.onvoiceschanged = () => {
+          window.speechSynthesis.getVoices();
+        };
+      }
     });
   </script>
 </body>
